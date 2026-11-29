@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "6",
-  "chapterId": "149.00",
-  "hadithNumber": "915",
+  "bookNumber": "introduction",
+  "chapterId": "28.00",
+  "hadithNumber": "242",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "149",
-      "chapterTitle": "Permissibility of expressing feelings of agony in Serious Illness",
-      "urn": 1608550,
-      "body": "<p>Sa'd bin Abu Waqqas (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) came to visit me when I had a severe pain. I said: \"I am suffering from such trouble as you are observing. I am a wealthy man and the only heir of mine is my daughter.\" (Then Sa'd narrated the whole incident).<br/><br/><b>[Al-Bukhari and Muslim]</b>.</p>",
+      "chapterNumber": "28",
+      "chapterTitle": "Covering Faults of the Muslims",
+      "urn": 1602390,
+      "body": "<p>Abu Hurairah (May Allah bepleased with him) reported: The Prophet (ﷺ) said, \"When a slave-girl commits fornication and this fact of fornication has become evident, she must be given the penalty of (fifty) lashes without hurling reproaches at her; if she does it again, she must be given the penalty but she should not be rebuked. If she does it for the third time, he should sell her, even for a rope woven from hair (i.e., something worthless)\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "149",
-      "chapterTitle": "باب جواز قول المريض‏:‏ أنا وجع أو شديد الوجع أو موعوك، أو وارأساه ونحو ذلك، وبيان أنه لا كراهة في ذلك إذا لم يكن علي التسخط وإظهار الجزع",
-      "urn": 1709080,
-      "body": "<p>- وعن سعد بن أبي وقاص رضي الله عنه قال‏:‏ جاءني رسول الله صلى الله عليه وسلم يعودني من وجع اشتد بي، فقلت‏:‏ بلغ بي ما ترى، وأنا ذو مال، ولايرثني إلا ابنتي، وذكر الحديث‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "28",
+      "chapterTitle": "- باب ستر عورات المسلمين والنهي عن إشاعتها لغير ضرورة",
+      "urn": 1702410,
+      "body": "<p>- وعنه النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا زنت الأمة فتبين زناها فليجلدها الحد، ولا يثرب عليها، ثم إن زنت الثانية فليجلدها الحد ولا يثرب عليها، ثم إن زنت الثالثة فليبعها ولو بحبل من شعر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ <a href=\"javascript:opencomment('‏(‏‏ ‏التثريب‏ ‏ التوبيخ‏ ‏')\">(15)</a></p>",
       "grades": []
     }
   ]
