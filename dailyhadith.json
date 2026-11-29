@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "17",
-  "chapterId": "349.00",
-  "hadithNumber": "1768",
+  "bookNumber": "8",
+  "chapterId": "208.00",
+  "hadithNumber": "1145",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "349",
-      "chapterTitle": "Prohibition for a Slave to run away from his Master",
-      "urn": 1625690,
-      "body": "<p>Jarir bin Abdullah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"If a slave runs away from his master, his responsibility to him is absolved.\"<br/><br/><b>[Muslim]</b>.</p>",
+      "chapterNumber": "208",
+      "chapterTitle": "Inducement to Perform Tahiyyat-ul-Masjid (Upon Entering the Mosque)",
+      "urn": 1621890,
+      "body": "<p>Jabir (May Allah be pleased with him) reported: I came to the Prophet (ﷺ) when he was in the mosque, and he said to me, \"Perform two Rak'ah prayer.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "349",
-      "chapterTitle": "- باب تغليظ تحريم إباق العبد من سيده",
-      "urn": 1717570,
-      "body": "<p>- عن جرير بن عبد الله رضي الله عنه قال ‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏\"‏أيما عبد أبق، فقد برئت منه الذمة ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏</p>",
+      "chapterNumber": "208",
+      "chapterTitle": "- باب الحث على صلاة تحية المسجد بركعتين وكراهية الجلوس قبل أن يصلي ركعتين في أي وقت دخل سواء صلى ركعتين بنية التحية أو صلاة فريضة أو سنة راتبة أو غيرها‏:‏",
+      "urn": 1711350,
+      "body": "<p>- وعن جابر، رضي الله عنه قال‏:‏ أتيت النبي صلى الله عليه وسلم وهو في المسجد فقال‏:‏ ‏\"‏صلِ ركعتين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
