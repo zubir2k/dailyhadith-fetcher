@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "41.00",
-  "hadithNumber": "336",
+  "bookNumber": "17",
+  "chapterId": "349.00",
+  "hadithNumber": "1768",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "41",
-      "chapterTitle": "Prohibition of Disobeying Parents and severance of Relations",
-      "urn": 1603330,
-      "body": "<p>Abu Bakrah Nufai' bin Al-Harith (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"Shall I not inform you of the biggest of the major sins?\" Messenger of Allah (ﷺ) asked this question thrice. We said, \"Yes, O Messenger of Allah. (Please inform us.)\". He said, \"Ascribing partners to Allah, and to be undutiful to your parents\". Messenger of Allah (ﷺ) sat up from his reclining position and said, \"And I warn you against giving forged statement and a false testimony; I warn you against giving forged statement and a false testimony\". Messenger of Allah (ﷺ) kept on repeating that warning till we wished he would stop.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "349",
+      "chapterTitle": "Prohibition for a Slave to run away from his Master",
+      "urn": 1625690,
+      "body": "<p>Jarir bin Abdullah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"If a slave runs away from his master, his responsibility to him is absolved.\"<br/><br/><b>[Muslim]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "41",
-      "chapterTitle": "- باب تحريم العقوق وقطيعة الرحم",
-      "urn": 1703330,
-      "body": "<p>و عن أبي بكرة نفيع بن الحارث رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ألا أنبئكم بأكبر الكبائر‏؟‏‏\"‏ ثلاثًا قلنا‏:‏ بلى يا رسول الله‏:‏ قال‏:‏ ‏\"‏الإشراك بالله، وعقوق الوالدين\" وكان متكئاً فجلس، فقال: \"ألا و قول الزور و شهادة الزور\" فما زال يكررها حتى قلنا: ليته سكتز‏ ‏(‏‏(‏متفق عليه‏)‏‏)</p>",
+      "chapterNumber": "349",
+      "chapterTitle": "- باب تغليظ تحريم إباق العبد من سيده",
+      "urn": 1717570,
+      "body": "<p>- عن جرير بن عبد الله رضي الله عنه قال ‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏\"‏أيما عبد أبق، فقد برئت منه الذمة ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏</p>",
       "grades": []
     }
   ]
