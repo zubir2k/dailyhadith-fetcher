@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "17",
-  "chapterId": "302.00",
-  "hadithNumber": "1663",
+  "chapterId": "254.00",
+  "hadithNumber": "1517",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "302",
-      "chapterTitle": "Prohibition of Bewailing the Deceased",
-      "urn": 1624640,
-      "body": "<p>Ibn 'Umar (May Allah be pleased with them) said: The Messenger of Allah (ﷺ) visited Sa'd bin 'Ubadah during his illness. He was accompanied by 'Abdur-Rahman bin 'Auf, Sa'd bin Abu Waqqas and 'Abdullah bin Mas'ud (May Allah be pleased with them). When they entered his house, they found him unconscious. The Messenger of Allah (ﷺ) asked, \"Has he died?\" They replied: \"No, O Messenger of Allah.\" Hearing this the Messenger of Allah (ﷺ) began to weep. When his Companions saw this, they also began to weep too. He said, \"Listen attentively: Allah does not punish for the shedding of tears or the grief of the heart, but takes to task or show mercy because of the utterances of this (and he pointed to his tongue).\"<br/><br/><b>[Al- Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "254",
+      "chapterTitle": "The Prohibition of Backbiting and the Commandment of Guarding one's Tongue",
+      "urn": 1623180,
+      "body": "<p>Sufyan bin 'Abdullah (May Allah be pleased with him) reported: I asked: \"O Messenger of Allah! Tell me, of something to which I may remain steadfast.\" He (ﷺ) said, \"Say: My Rubb is Allah and then remain steadfast.\" Then I said: \"O Messenger of Allah! What do you fear most about me?\" He took hold of his own tongue and said: \"This.\"<br/><br/><b>[At-Tirmidhi]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "302",
-      "chapterTitle": "- باب تحريم النياحة على الميت ولطم الخد وشق الجيب ونتف الشعر وحلقه، والدعاء بالويل والثبور",
-      "urn": 1716530,
-      "body": "<p>- وعن ابن عمر رضي الله عنهما قال‏:‏ اشتكى سعد بن عبادة رضي الله عنه شكوى فأتاه رسول الله صلى الله عليه وسلم يعوده مع عبد الرحمن بن عوف، وسعد بن أبي وقاص، وعبد الله بن مسعود رضي الله عنهم، فلما دخل عليه، وجده في غشية فقال‏:‏ ‏\"‏أقضي‏؟‏‏\"‏ قالوا‏:‏ لا يا رسول الله فبكى رسول الله صلى الله عليه وسلم فلما رأى القوم بكاء النبي صلى الله عليه وسلم بكوا، قال‏:‏ ‏\"‏ألا تسمعون‏؟‏ إن الله لا يُعذب بدمع العين، ولا بحزن القلب، ولكن يعذب بهذا‏\"‏ وأشار إلى لسانه ‏\"‏أو يرحم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "254",
+      "chapterTitle": "باب تحريم الغيبة والأمر بحفظ اللسان",
+      "urn": 1715070,
+      "body": "<p>- وعن سفيان بن عبد الله رضي الله عنه قال‏:‏ قلت يا رسول الله حدثني بأمر أعتصم به قال‏:‏ ‏\"‏ قل ربي الله ثم استقم‏\"‏ قلت‏:‏ يا رسول الله ما أخوف ما تخاف علي‏؟‏ فأخذ بلسان نفسه، ثم قال‏:‏ “هذا”‏.‏ رواه الترمذي وقال حديث حسن صحيح‏.‏</p>",
       "grades": []
     }
   ]
