@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "8",
-  "chapterId": "193.00",
-  "hadithNumber": "1074",
+  "bookNumber": "introduction",
+  "chapterId": "50.00",
+  "hadithNumber": "403",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "193",
-      "chapterTitle": "Strict Orders for Observance of Obligatory Salat",
-      "urn": 1621170,
-      "body": "<p>Ibn Mas'ud (May Allah be pleased with him) reported: I asked the Messenger of Allah (ﷺ): \"Which act is the best?\" He (ﷺ) said, \"As-Salat at their fixed times.\" I asked, \"What next?\" He (ﷺ) said, \"Being dutiful to parents.\" I asked, \"What next?\" He (ﷺ) said, \"Striving (Jihad) in the way of Allah.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "50",
+      "chapterTitle": "Fear (of Allah)",
+      "urn": 1603990,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"The people will perspire on the Day of Resurrection and their perspiration will be seventy cubits down in the earth and it will reach up to their ears (they will be bridled with it)\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "193",
-      "chapterTitle": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏",
-      "urn": 1710640,
-      "body": "<p>- وعن ابن مسعود رضي الله عنه قال‏:‏ سألت رسول الله صلى الله عليه وسلم ‏:‏ أي الأعمال أفضل‏؟‏ قال‏:‏ ‏\"‏الصلاة على أوقتها‏\"‏ قلت‏:‏ ثم أي‏؟‏ قال‏:‏ ‏\"‏بر الوالدين‏\"‏ قلت ثم أي‏؟‏ قال‏:‏ ‏\"‏ الجهاد في سبيل الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
+      "chapterNumber": "50",
+      "chapterTitle": "- باب الخوف",
+      "urn": 1703990,
+      "body": "<p>- وعن أبي هريرة، رضي الله عنه ، أن رسول الله صلى الله عليه وسلم، قال‏:‏ ‏\"‏يعرق الناس يوم القيامة حتى يذهب عرقهم في الأرض سبعين ذراعاً، ويلجمهم حتى يبلغ آذانهم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\n<br/>\n'‏‏(‏‏(‏ومعنى ‏ ‏يذهب في الأرض‏ ‏ ‏:‏ ينزل ويغوص‏)‏‏)‏‏.‏ ‏'</p>",
       "grades": []
     }
   ]
