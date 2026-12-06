@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "50.00",
-  "hadithNumber": "403",
+  "bookNumber": "2",
+  "chapterId": "100.00",
+  "hadithNumber": "728",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "50",
-      "chapterTitle": "Fear (of Allah)",
-      "urn": 1603990,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"The people will perspire on the Day of Resurrection and their perspiration will be seventy cubits down in the earth and it will reach up to their ears (they will be bridled with it)\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.</p>",
+      "chapterNumber": "100",
+      "chapterTitle": "Saying Bismillah Before and Al-Hamdulillah After Eating",
+      "urn": 1607160,
+      "body": "<p>'Aishah (May Allah be pleased with her) reported: Messenger of Allah (ﷺ) said, \"When any of you wants to eat, he should mention the Name of Allah in the begining, (i.e., say Bismillah). If he forgets to do it in the beginning, he should say Bismillah awwalahu wa akhirahu (I begin with the Name of Allah at the beginning and at the end).\"<br/><br/><b>[At-Tirmidhi and Abu Dawud]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "50",
-      "chapterTitle": "- باب الخوف",
-      "urn": 1703990,
-      "body": "<p>- وعن أبي هريرة، رضي الله عنه ، أن رسول الله صلى الله عليه وسلم، قال‏:‏ ‏\"‏يعرق الناس يوم القيامة حتى يذهب عرقهم في الأرض سبعين ذراعاً، ويلجمهم حتى يبلغ آذانهم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\n<br/>\n'‏‏(‏‏(‏ومعنى ‏ ‏يذهب في الأرض‏ ‏ ‏:‏ ينزل ويغوص‏)‏‏)‏‏.‏ ‏'</p>",
+      "chapterNumber": "100",
+      "chapterTitle": "- باب التسمية في أوله والحمد في آخره",
+      "urn": 1707240,
+      "body": "<p>- وعن عائشة رضى الله عنها قالت ‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إذا أكل أحدكم فليذكر اسم الله تعالى، فإذا نسى أن يذكر اسم الله تعالى في أوله، فليقل، بسم الله أوله وآخره‏\"‏‏.‏\n((رواه أبو داود والترمذي))</p>",
       "grades": []
     }
   ]
