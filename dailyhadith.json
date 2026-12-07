@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "11",
-  "chapterId": "234.00",
-  "hadithNumber": "1340",
+  "bookNumber": "introduction",
+  "chapterId": "54.00",
+  "hadithNumber": "446",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "234",
-      "chapterTitle": "Obligation of Jihad",
-      "urn": 1612100,
-      "body": "<p>Abu Umamah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"He who observes Saum (fasting) for a day in the Cause of Allah, Allah will keep his face from Hell-fire at a distance equivalent to that between heaven and the earth.\"<br/><br/><b>[At- Tirmidhi]</b>.</p>",
+      "chapterNumber": "54",
+      "chapterTitle": "Excellence of Weeping out of Fear from Allah (swt)",
+      "urn": 1604420,
+      "body": "<p>Ibn Mas'ud (May Allah be pleased with him) reported: The Prophet (ﷺ) said to me: \"Recite the Qur'an to me\". I said, \"O Messenger of Allah! Shall I recite the Qur'an to you, when it has been revealed to you?\" He (ﷺ) replied, \"I love to hear it recited by others\". So I recited to him a portion from Surat An-Nisa'. When I reached the Ayah:<br/><br/>\"How (will it be) then, when We bring from each nation a witness and We bring you (O Muhammad (ﷺ)) as a witness against these people?\". (4:41)<br/><br/>He (ﷺ) said, \"Enough for now\". When I looked at him I saw his eyes were shedding tears.<br/><br/><b>[Al- Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "234",
-      "chapterTitle": "- باب وجوب الجهاد وفضل الغدوة والروحة",
-      "urn": 1713300,
-      "body": "<p>- وعن أبي أمامة، رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏من صام يومًا في سبيل الله جعل الله بينه وبين النار خندقًا كما بين السماء والأرض‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "54",
+      "chapterTitle": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه",
+      "urn": 1704410,
+      "body": "<p>- وعن ابن مسعود، رضي الله عنه ، قال‏:‏ قال لي النبي، صلى الله عليه وسلم، “اقرأ علي القرآن” قلت‏:‏ يا رسول الله أقرأ عليك وعليك أنزل ‏؟‏‏!‏ قال‏:‏‏\"‏إنى أحب أن أسمعه من غيري” فقرأت عليه سورة النساء، حتى جئت إلى هذه الآية ‏(‏فكيف إذا جئنا من كل أمة بشهيد وجئنا بك على هؤلاء شهيداً‏}‏ ‏(‏‏(‏النساء‏:‏41‏)‏‏)‏ قال‏:‏ ‏\"‏حسبك الآن‏\"‏ فالتفت إليه، فإذا عيناه تذرفان ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏</p>",
       "grades": []
     }
   ]
