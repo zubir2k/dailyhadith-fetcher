@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "8",
-  "chapterId": "212.00",
-  "hadithNumber": "1180",
+  "bookNumber": "introduction",
+  "chapterId": "75.00",
+  "hadithNumber": "646",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "212",
-      "chapterTitle": "Excellence of Standing in Prayer at Night",
-      "urn": 1622240,
-      "body": "<p>'Aishah (May Allah be pleased with her) reported: Whenever the Messenger of Allah (ﷺ) stood for Salat at night, he would start his prayer with two brief Rak'ah.<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "75",
+      "chapterTitle": "Forgiveness of the Ignorant",
+      "urn": 1606400,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"The strong man is not the one who wrestles, but the strong man is in fact the one who controls himself in a fit of rage.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "212",
-      "chapterTitle": "- باب فضل قيام الليل‏:‏",
-      "urn": 1711700,
-      "body": "<p>- وعن عائشة رضي الله عنها قالت كان رسول الله صلى الله عليه وسلم إذا قام من الليل افتتح صلاته بركعتين خفيفتين ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "75",
+      "chapterTitle": "- باب العفو والإعراض عن الجاهلين",
+      "urn": 1706420,
+      "body": "<p>- وعن أبى هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ليس الشديد بالصرعة، إنما الشديد الذى يملك نفسه عند الغضب” ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
       "grades": []
     }
   ]
