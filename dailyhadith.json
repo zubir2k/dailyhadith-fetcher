@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "75.00",
-  "hadithNumber": "646",
+  "bookNumber": "17",
+  "chapterId": "330.00",
+  "hadithNumber": "1740",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "75",
-      "chapterTitle": "Forgiveness of the Ignorant",
-      "urn": 1606400,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"The strong man is not the one who wrestles, but the strong man is in fact the one who controls himself in a fit of rage.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "330",
+      "chapterTitle": "Undesirability of Calling Grapes 'Al-Karm'",
+      "urn": 1625410,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"None of you should use the word Al-Karm for grapes, for Al-Karm is a Muslim (worthy of respect).\"<br/><br/><b>[Al- Bukhari and Muslim]</b><br/><br/>Another narration is: \"Verily, Al-Karm is the heart of a true believer.\"<br/><br/>Another narration is: \"People have named grapes as Al-Karm; verily, only the heart of a believer is Al-Karm.\"<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "75",
-      "chapterTitle": "- باب العفو والإعراض عن الجاهلين",
-      "urn": 1706420,
-      "body": "<p>- وعن أبى هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ليس الشديد بالصرعة، إنما الشديد الذى يملك نفسه عند الغضب” ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
+      "chapterNumber": "330",
+      "chapterTitle": "- باب كراهية تسمية العنب كَرْمًا",
+      "urn": 1717300,
+      "body": "<p>- عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏لا تسموا العنب الكَرْم، فإن الكَرْم المسلم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ‏(‏‏(‏وهذا لفظ مسلم‏)‏‏)‏‏.‏ \nوفي رواية‏:‏ ‏\"‏فإنما الكرم قلب المؤمن‏\"‏ وفي رواية للبخاري ومسلم‏:‏ ‏\"‏يقولون الكرم، إنما الكرم قلب المؤمن‏\"‏‏.‏</p>",
       "grades": []
     }
   ]
