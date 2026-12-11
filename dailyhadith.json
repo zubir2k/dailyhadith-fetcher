@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "17",
-  "chapterId": "330.00",
-  "hadithNumber": "1740",
+  "bookNumber": "introduction",
+  "chapterId": "40.00",
+  "hadithNumber": "320",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "330",
-      "chapterTitle": "Undesirability of Calling Grapes 'Al-Karm'",
-      "urn": 1625410,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"None of you should use the word Al-Karm for grapes, for Al-Karm is a Muslim (worthy of respect).\"<br/><br/><b>[Al- Bukhari and Muslim]</b><br/><br/>Another narration is: \"Verily, Al-Karm is the heart of a true believer.\"<br/><br/>Another narration is: \"People have named grapes as Al-Karm; verily, only the heart of a believer is Al-Karm.\"<br/><br/></p>",
+      "chapterNumber": "40",
+      "chapterTitle": "Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+      "urn": 1603170,
+      "body": "<p>Anas (May Allah be pleased with him) reported: Abu Talhah (May Allah be pleased with him) was the richest among the Ansar of Al-Madinah and possessed the largest property; and among his possessions what he loved most was his garden known as Bairuha' which was opposite the mosque, and Messenger of Allah (ﷺ) often visited it and drank from its fresh water. When this ayah was revealed: \"By no means shall you attain Al-Birr (piety, righteousness - here it means Allah's reward, i.e., Jannah), unless you spend (in Allah's Cause) of that which you love,\" (3:92). Abu Talhah came to Messenger of Allah (ﷺ), and said: \"Allah says in His Book: 'By no means shall you attain Al-Birr, unless you spend (in Allah's Cause) of that which you love,' and the dearest of my property is Bairuha' so I have given it as Sadaqah (charity) for Allah's sake, and I anticipate its reward with Him; so spend it, O Messenger of Allah, as Allah guides you\". Messenger of Allah (ﷺ) said, \"Well-done! That is profitable property. I have heard what you have said, but I think you should spend it on your nearest relatives.\" So Abu Talhah distributed it among his nearest relatives and cousins.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "330",
-      "chapterTitle": "- باب كراهية تسمية العنب كَرْمًا",
-      "urn": 1717300,
-      "body": "<p>- عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏لا تسموا العنب الكَرْم، فإن الكَرْم المسلم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ‏(‏‏(‏وهذا لفظ مسلم‏)‏‏)‏‏.‏ \nوفي رواية‏:‏ ‏\"‏فإنما الكرم قلب المؤمن‏\"‏ وفي رواية للبخاري ومسلم‏:‏ ‏\"‏يقولون الكرم، إنما الكرم قلب المؤمن‏\"‏‏.‏</p>",
+      "chapterNumber": "40",
+      "chapterTitle": "- باب بر الوالدين وصلة الأرحام",
+      "urn": 1703170,
+      "body": "<p>- وعنه قال‏:‏ كان أبو طلحة أكثر الأنصار بالمدينة مالاً من نخل، وكان أحب أمواله إليه بيرحاء، وكانت مستقبلة المسجد، وكان رسول الله صلى الله عليه وسلم يدخلها، ويشرب من ماء فيها طيب، فلما نزلت هذه الآية‏:‏ ‏{‏لن تنالوا البر حتى تنفقوا مما تحبون‏}‏ ‏(‏‏(‏آل عمران‏:‏ 92‏)‏‏)‏ قام أبو طلحة إلى رسول الله صلى الله عليه وسلم فقال‏:‏ يا رسول الله إن الله تبارك وتعالى يقول‏:‏ ‏{‏لن تنالوا البر حتى تنفقوا مما تحبون‏} وإن أحب مالي إلي بيرحاء، وإنها صدقة لله تعالى، وأرجو برها وذخرها عند الله تعالى، فضعها يا رسول الله حيث أراك الله‏.‏ فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏بخ‏!‏ ذلك مال رابح، وذلك مال رابح‏!‏ وقد سمعت ما قلت، وإني أرى أن تجعلها في الأقربين‏\"‏ فقال أبو طلحة‏:‏ أفعل يا رسول الله، فقسمها أبو طلحة في أقاربه وبني عمه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ \n<br/>\nوسبق بيان ألفاظه في‏:‏ باب الإنفاق مما يحب‏.‏</p>",
       "grades": []
     }
   ]
