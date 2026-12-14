@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "introduction",
-  "chapterId": "54.00",
-  "hadithNumber": "446",
+  "chapterId": "40.00",
+  "hadithNumber": "317",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "54",
-      "chapterTitle": "Excellence of Weeping out of Fear from Allah (swt)",
-      "urn": 1604420,
-      "body": "<p>Ibn Mas'ud (May Allah be pleased with him) reported: The Prophet (ﷺ) said to me: \"Recite the Qur'an to me\". I said, \"O Messenger of Allah! Shall I recite the Qur'an to you, when it has been revealed to you?\" He (ﷺ) replied, \"I love to hear it recited by others\". So I recited to him a portion from Surat An-Nisa'. When I reached the Ayah:<br/><br/>\"How (will it be) then, when We bring from each nation a witness and We bring you (O Muhammad (ﷺ)) as a witness against these people?\". (4:41)<br/><br/>He (ﷺ) said, \"Enough for now\". When I looked at him I saw his eyes were shedding tears.<br/><br/><b>[Al- Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "40",
+      "chapterTitle": "Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+      "urn": 1603140,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"May he be disgraced! May he be disgraced! May he be disgraced, whose parents, one or both, attain old age during his life time, and he does not enter Jannah (by rendering being dutiful to them)\".<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "54",
-      "chapterTitle": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه",
-      "urn": 1704410,
-      "body": "<p>- وعن ابن مسعود، رضي الله عنه ، قال‏:‏ قال لي النبي، صلى الله عليه وسلم، “اقرأ علي القرآن” قلت‏:‏ يا رسول الله أقرأ عليك وعليك أنزل ‏؟‏‏!‏ قال‏:‏‏\"‏إنى أحب أن أسمعه من غيري” فقرأت عليه سورة النساء، حتى جئت إلى هذه الآية ‏(‏فكيف إذا جئنا من كل أمة بشهيد وجئنا بك على هؤلاء شهيداً‏}‏ ‏(‏‏(‏النساء‏:‏41‏)‏‏)‏ قال‏:‏ ‏\"‏حسبك الآن‏\"‏ فالتفت إليه، فإذا عيناه تذرفان ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏</p>",
+      "chapterNumber": "40",
+      "chapterTitle": "- باب بر الوالدين وصلة الأرحام",
+      "urn": 1703150,
+      "body": "<p>- وعنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ رغم أنف، ثم رغم أنف، ثم رغم أنف من أدرك أبويه عند الكبر، أحدهما أو كليهما، فلم يدخل الجنة‏\"‏ ((رواه مسلم))</p>",
       "grades": []
     }
   ]
