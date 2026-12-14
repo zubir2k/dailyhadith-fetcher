@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "40.00",
-  "hadithNumber": "317",
+  "bookNumber": "11",
+  "chapterId": "234.00",
+  "hadithNumber": "1340",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "40",
-      "chapterTitle": "Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
-      "urn": 1603140,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"May he be disgraced! May he be disgraced! May he be disgraced, whose parents, one or both, attain old age during his life time, and he does not enter Jannah (by rendering being dutiful to them)\".<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "234",
+      "chapterTitle": "Obligation of Jihad",
+      "urn": 1612100,
+      "body": "<p>Abu Umamah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"He who observes Saum (fasting) for a day in the Cause of Allah, Allah will keep his face from Hell-fire at a distance equivalent to that between heaven and the earth.\"<br/><br/><b>[At- Tirmidhi]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "40",
-      "chapterTitle": "- باب بر الوالدين وصلة الأرحام",
-      "urn": 1703150,
-      "body": "<p>- وعنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ رغم أنف، ثم رغم أنف، ثم رغم أنف من أدرك أبويه عند الكبر، أحدهما أو كليهما، فلم يدخل الجنة‏\"‏ ((رواه مسلم))</p>",
+      "chapterNumber": "234",
+      "chapterTitle": "- باب وجوب الجهاد وفضل الغدوة والروحة",
+      "urn": 1713300,
+      "body": "<p>- وعن أبي أمامة، رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏من صام يومًا في سبيل الله جعل الله بينه وبين النار خندقًا كما بين السماء والأرض‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
