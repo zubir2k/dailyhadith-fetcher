@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "11",
-  "chapterId": "234.00",
-  "hadithNumber": "1340",
+  "bookNumber": "6",
+  "chapterId": "144.00",
+  "hadithNumber": "900",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "234",
-      "chapterTitle": "Obligation of Jihad",
-      "urn": 1612100,
-      "body": "<p>Abu Umamah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"He who observes Saum (fasting) for a day in the Cause of Allah, Allah will keep his face from Hell-fire at a distance equivalent to that between heaven and the earth.\"<br/><br/><b>[At- Tirmidhi]</b>.</p>",
+      "chapterNumber": "144",
+      "chapterTitle": "Visiting the Sick",
+      "urn": 1608450,
+      "body": "<p>Anas (May Allah be pleased with him) reported: A young Jewish boy who was in the service of the Prophet (ﷺ) fell ill. The Prophet (ﷺ) went to visit him. He sat down by his head and said to him, \"Embrace Islam.\" The little boy looked at his father who was sitting beside him. He said: \"Obey Abul-Qasim (i.e., the Messenger of Allah (ﷺ)).\" So he embraced Islam and the Prophet (ﷺ) stepped out saying, \"Praise be to Allah Who has saved\nhim from Hell-fire.\"\n</p>\n<p>\n<b>[Al-Bukhari]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "234",
-      "chapterTitle": "- باب وجوب الجهاد وفضل الغدوة والروحة",
-      "urn": 1713300,
-      "body": "<p>- وعن أبي أمامة، رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏من صام يومًا في سبيل الله جعل الله بينه وبين النار خندقًا كما بين السماء والأرض‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "144",
+      "chapterTitle": "- باب عيادة المريض",
+      "urn": 1708930,
+      "body": "<p>- وعن أنس رضي الله عنه قال‏:‏ كان غلام يهودي يخدم النبي صلى الله عليه وسلمى الله عليه وسلم الله عليه وسلم فمرض فأتاه النبي صلى الله عليه وسلم الله عليه وسلم الله عليه وسلم يعوده، فقعد عند رأسه فقال له‏:‏ ‏\"‏أسلم‏\"‏ فنظر إلي أبيه وهو عنده‏؟‏ فقال‏:‏ أطع أبا القاسم، فأسلم، فخرج النبي صلى الله عليه وسلمى الله عليه وسلم الله عليه وسلم وهو يقول‏:‏ “الحمد لله الذي أنقذه من النار” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
