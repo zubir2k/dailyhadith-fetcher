@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "6",
-  "chapterId": "146.00",
-  "hadithNumber": "910",
+  "bookNumber": "introduction",
+  "chapterId": "21.00",
+  "hadithNumber": "178",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "146",
-      "chapterTitle": "Recommendation of Inquiring the Family Members of the Patient about his Condition",
-      "urn": 1608535,
-      "body": "<p>Ibn `Abbas (May Allah be pleased with them) reported: When `Ali (May Allah be pleased with him) came out after visiting the Messenger of Allah (ﷺ) during his last illness, the people asked: \"How is Messenger of Allah (ﷺ), O Abul-Hasan?'' He replied: \"Praise be to Allah, he (ﷺ) is feeling better.''\n</p>\n<p>\n<b>[Al-Bukhari]</b>.</p>",
+      "chapterNumber": "21",
+      "chapterTitle": "Assistance towards righteousness and piety",
+      "urn": 1601770,
+      "body": "<p>Abu Sa'id Al-Khudri (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) sent a detachment to Banu Lahyan tribe and remarked, \"Let one of every two men get ready to advance, and both will earn the same reward\".<br/><br/><b>[Muslim]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "146",
-      "chapterTitle": "باب استحباب سؤال أهل المريض عن حاله",
-      "urn": 1709030,
-      "body": "<p>- عن ابن عباس، رضي الله عنهما، أن علي بن أبي طالب، رضي الله عنه خرج من عند رسول الله صلى الله عليه وسلم ، في وجعه الذي توفي فيه فقال الناس‏:‏ يا أبا الحسن كيف أصبح رسول الله صلى الله عليه وسلم ‏؟‏ قال‏:‏ أصبح بحمد الله بارئاً‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "21",
+      "chapterTitle": "- باب التعاون على البر والتقوى",
+      "urn": 1701770,
+      "body": "<p>- وعن أبي سعيد الخدري رضي الله عنه أن رسول الله صلى الله عليه وسلم، بعث بعثاً إلى بني لحيان من هذيل فقال‏:‏ ‏\"‏ لينبعث من كل رجلين أحدهما والأجر بينهما‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
