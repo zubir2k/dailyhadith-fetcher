@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "6.00",
-  "hadithNumber": "70",
+  "bookNumber": "11",
+  "chapterId": "234.00",
+  "hadithNumber": "1306",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "6",
-      "chapterTitle": "Piety",
-      "urn": 1600700,
-      "body": "<p>Abu Sa'id Al-Khudri (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"The life of the world is sweet and green. Allah makes you generations succeeding one another so that He may try you in respect of your actions. So beware of the beguilements of the world and those of women. The first trial of Banu Israel was through women\".<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "234",
+      "chapterTitle": "Obligation of Jihad",
+      "urn": 1611760,
+      "body": "<p>Zaid bin Khalid (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) said, \"He who equips a Ghazi (fighter) in the way of Allah is as if he has taken part in the fighting himself; and he who looks after the dependants of a Ghazi in his absence, is as if he has taken part in the fighting himself.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "6",
-      "chapterTitle": "- باب التقوى",
-      "urn": 1700700,
-      "body": "<p>- الثاني‏:‏ عن أبي سعيد الخدري رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ إن الدنيا حلوة خضرة، وإن الله مستخلفكم فيها فينظر كيف تعملون، فاتقوا الدنيا واتقوا النساء؛ فإن أول فتنة بني إسرائيل كانت في النساء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "234",
+      "chapterTitle": "- باب وجوب الجهاد وفضل الغدوة والروحة",
+      "urn": 1712960,
+      "body": "<p>- وعن زيد بن خالد، رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏من جهز غازيًا في سبيل الله فقد غزا ومن خلف غازيا في أهله بخير فقد غزا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
       "grades": []
     }
   ]
