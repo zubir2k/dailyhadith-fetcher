@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "8",
-  "chapterId": "189.00",
-  "hadithNumber": "1054",
+  "bookNumber": "introduction",
+  "chapterId": "6.00",
+  "hadithNumber": "70",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "189",
-      "chapterTitle": "The Excellence of Proceeding towards the Mosque Walking",
-      "urn": 1620970,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"He who purifies (performs Wudu') himself in his house and then walks to one of the houses of Allah (mosque) for performing an obligatory Salat, one step of his will wipe out his sins and another step will elevate his rank (in Jannah).\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "6",
+      "chapterTitle": "Piety",
+      "urn": 1600700,
+      "body": "<p>Abu Sa'id Al-Khudri (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"The life of the world is sweet and green. Allah makes you generations succeeding one another so that He may try you in respect of your actions. So beware of the beguilements of the world and those of women. The first trial of Banu Israel was through women\".<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "189",
-      "chapterTitle": "- باب فضل المشي إلى المساجد‏:‏",
-      "urn": 1710440,
-      "body": "<p>- وعنه أن النبي صلى الله عليه وسلم قال‏:‏‏\"‏من تطهر في بيته، ثم مضى إلى بيت من بيوت الله، ليقضي فريضة من فرائض الله كانت خطواته، إحداها تحط خطيئة، والأخرى ترفع درجة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "6",
+      "chapterTitle": "- باب التقوى",
+      "urn": 1700700,
+      "body": "<p>- الثاني‏:‏ عن أبي سعيد الخدري رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ إن الدنيا حلوة خضرة، وإن الله مستخلفكم فيها فينظر كيف تعملون، فاتقوا الدنيا واتقوا النساء؛ فإن أول فتنة بني إسرائيل كانت في النساء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
