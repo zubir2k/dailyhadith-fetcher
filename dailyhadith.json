@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "introduction",
-  "chapterId": "21.00",
-  "hadithNumber": "178",
+  "chapterId": "59.00",
+  "hadithNumber": "542",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "21",
-      "chapterTitle": "Assistance towards righteousness and piety",
-      "urn": 1601770,
-      "body": "<p>Abu Sa'id Al-Khudri (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) sent a detachment to Banu Lahyan tribe and remarked, \"Let one of every two men get ready to advance, and both will earn the same reward\".<br/><br/><b>[Muslim]</b>.</p>",
+      "chapterNumber": "59",
+      "chapterTitle": "Encouraging Livelihood by (working with) Hands and Abstaining from Begging",
+      "urn": 1605380,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Prophet (ﷺ) said, \"No food is better to man than that which he earns through his manual work. Dawud (ﷺ), the Prophet (ﷺ) of Allah, ate only out of his earnings from his manual work.\"<br/><br/><b>[Al- Bukhari]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "21",
-      "chapterTitle": "- باب التعاون على البر والتقوى",
-      "urn": 1701770,
-      "body": "<p>- وعن أبي سعيد الخدري رضي الله عنه أن رسول الله صلى الله عليه وسلم، بعث بعثاً إلى بني لحيان من هذيل فقال‏:‏ ‏\"‏ لينبعث من كل رجلين أحدهما والأجر بينهما‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "59",
+      "chapterTitle": "- باب الحث على الأكل من عمل يده والتعفف به عن السؤال والتعرض للإعطاء",
+      "urn": 1705380,
+      "body": "<p>- وعن المقدام بن معد يكرب رضي الله عنه، عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ ما أكل أحد طعاماً قط خيراً من أن يأكل من عمل يده، وإن نبى الله دواد صلى الله عليه وسلم كان يأكل من عمل يده‏\"‏‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
