@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "8",
-  "chapterId": "194.00",
-  "hadithNumber": "1091",
+  "bookNumber": "13",
+  "chapterId": "242.00",
+  "hadithNumber": "1396",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "194",
-      "chapterTitle": "The Excellence of Standing in the First Row (In Salat)",
-      "urn": 1621340,
-      "body": "<p>Ibn 'Umar (May Allah be pleased with them) reported: The Messenger of Allah (ﷺ) said, \"Arrange the rows in order, stand shoulder to shoulder, close the gaps, be accommodating to your brothers, and do not leave gaps for Satan. Whoever joins up a row, he will be joined to Allah (i.e., to the Mercy of Allah); and whoever cuts off a row, he will be cut off from Allah (i.e., from His Mercy).\"<br/><br/><b>[Abu Dawud]</b>.<br/><br/></p>",
+      "chapterNumber": "242",
+      "chapterTitle": "The Obligation of Gratitude",
+      "urn": 1612630,
+      "body": "<p>Anas bin Malik (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) said, \"Allah is pleased with His slave who says: 'Al-hamdu lillah (praise be to Allah)' when he takes a morsel of food and drinks a draught of water.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "194",
-      "chapterTitle": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها",
-      "urn": 1710810,
-      "body": "<p>- وعن ابن عمر رضي الله عنهما، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏أقيموا الصفوف، وحاذوا المناكب، وسدوا الخلل، ولينوا بأيدي إخوانكم، ولا تذروا فرجات للشيطان، ومن وصل صفًا وصله الله، ومن قطع صفًا قطعه الله‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "242",
+      "chapterTitle": "- باب وجوب الشكر",
+      "urn": 1713860,
+      "body": "<p>- وعن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إن الله ليرضى عن العبد يأكل الأكلة فيحمده عليها، ويشرب الشربة، فيحمده عليها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
