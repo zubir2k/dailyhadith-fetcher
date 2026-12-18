@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "13",
-  "chapterId": "242.00",
-  "hadithNumber": "1396",
+  "bookNumber": "introduction",
+  "chapterId": "36.00",
+  "hadithNumber": "294",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "242",
-      "chapterTitle": "The Obligation of Gratitude",
-      "urn": 1612630,
-      "body": "<p>Anas bin Malik (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) said, \"Allah is pleased with His slave who says: 'Al-hamdu lillah (praise be to Allah)' when he takes a morsel of food and drinks a draught of water.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "36",
+      "chapterTitle": "Sustentation of the Members of the Family",
+      "urn": 1602910,
+      "body": "<p>'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported: Messenger of Allah (ﷺ) said, \"Neglecting one's own dependents is a reason enough for a man to commit a sin\".<br/><br/><b>[Abu Dawud]</b><br/><br/>The narration in Muslim is: Messenger of Allah (ﷺ) said, \"It is enough sin for a person to hold back the due of one whose provision is in his hand\".<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "242",
-      "chapterTitle": "- باب وجوب الشكر",
-      "urn": 1713860,
-      "body": "<p>- وعن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إن الله ليرضى عن العبد يأكل الأكلة فيحمده عليها، ويشرب الشربة، فيحمده عليها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "36",
+      "chapterTitle": "- باب النفقة على العيال",
+      "urn": 1702930,
+      "body": "<p>- وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ كفى بالمرء إثمًا أن يضيع من يقوت‏\"‏ حديث صحيح ‏(‏‏(‏رواه أبو داود وغيره‏)‏‏)‏‏.‏ \nورواه مسلم في صحيحه بمعناه قال‏:‏ ‏\"‏ كفى بالمرء إثمًا أن يحبس عمن يملك قوته‏\"‏‏.‏</p>",
       "grades": []
     }
   ]
