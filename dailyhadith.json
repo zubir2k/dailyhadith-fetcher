@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "11",
-  "chapterId": "234.00",
-  "hadithNumber": "1331",
+  "bookNumber": "8",
+  "chapterId": "194.00",
+  "hadithNumber": "1091",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "234",
-      "chapterTitle": "Obligation of Jihad",
-      "urn": 1612010,
-      "body": "<p>Abu Mas'ud (May Allah be pleased with him) reported: A man came to the Prophet (ﷺ) with a she-camel wearing a nose-string and said: \"This is (a gift) in the Cause of Allah.\" The Messenger of Allah (ﷺ) replied, \"You will have in return for it on the Day of Resurrection seven hundred she-camels and every one of them will be wearing a nose-string.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "194",
+      "chapterTitle": "The Excellence of Standing in the First Row (In Salat)",
+      "urn": 1621340,
+      "body": "<p>Ibn 'Umar (May Allah be pleased with them) reported: The Messenger of Allah (ﷺ) said, \"Arrange the rows in order, stand shoulder to shoulder, close the gaps, be accommodating to your brothers, and do not leave gaps for Satan. Whoever joins up a row, he will be joined to Allah (i.e., to the Mercy of Allah); and whoever cuts off a row, he will be cut off from Allah (i.e., from His Mercy).\"<br/><br/><b>[Abu Dawud]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "234",
-      "chapterTitle": "- باب وجوب الجهاد وفضل الغدوة والروحة",
-      "urn": 1713210,
-      "body": "<p>- وعن أبي مسعود رضي الله عنه قال‏:‏ جار رجل إلى النبي صلى الله عليه وسلم بناقة مخطومة فقال‏:‏ هذه في سبيل الله، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏لك بها يوم القيامة سبعمائة ناقة كلها مخطومة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "194",
+      "chapterTitle": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها",
+      "urn": 1710810,
+      "body": "<p>- وعن ابن عمر رضي الله عنهما، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏أقيموا الصفوف، وحاذوا المناكب، وسدوا الخلل، ولينوا بأيدي إخوانكم، ولا تذروا فرجات للشيطان، ومن وصل صفًا وصله الله، ومن قطع صفًا قطعه الله‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
