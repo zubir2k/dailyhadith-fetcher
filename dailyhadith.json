@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "introduction",
-  "chapterId": "51.00",
-  "hadithNumber": "433",
+  "chapterId": "27.00",
+  "hadithNumber": "232",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "51",
-      "chapterTitle": "Hope in Allah's Mercy",
-      "urn": 1604290,
-      "body": "<p>Ibn 'Umar (May Allah be pleased with them) reported: I heard Messenger of Allah (ﷺ) saying, \"A believer will be brought close to his Rubb on the Day of Resurrection and enveloping him in His Mercy, He (SWT) will make him confess his sins by saying: 'Do you remember (doing) this sin and this sin?' He will reply: 'My Rubb, I remember.' Then He (SWT) will say: 'I covered it up for you in the life of world, and I forgive it for you today.' Then the record of his good deeds will be handed to him\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "27",
+      "chapterTitle": "Reverence towards the Sanctity of the Muslims",
+      "urn": 1602290,
+      "body": "<p>Jundub bin Abdullah (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"When anyone offers the Fajr (dawn) prayer, in congregation, he is in the Protection of Allah. So let not Allah call him to account, withdrawing, in any respect, His Protection. Because, He will get hold of him and throw him down on his face in the Hell-fire.\"<br/><br/><b>[Muslim]</b><br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "51",
-      "chapterTitle": "- باب الرجاء",
-      "urn": 1704280,
-      "body": "<p>- وعن ابن عمر رضي الله عنهما قال‏:‏ سمعت رسول الله صلى الله عليه وسلم، يقول‏:‏ يدنى المؤمن يوم القيامة من ربه حتى يضع كنفه عليه، فيقرره بذنوبه، فيقول‏:‏ أتعرف ذنب كذا‏؟‏ أتعرف ذنب كذا‏؟‏ فيقول‏:‏ رب أعرف قال‏:‏ فإني قد سترتها عليك في الدنيا، وأنا أغفرها لك اليوم، فيعطى صحيفة حسناته‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\n<br/>\n‏‏(‏‏(‏كنفه‏:‏ ستره ورحمته‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "27",
+      "chapterTitle": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم",
+      "urn": 1702310,
+      "body": "<p>- وعن جندب بن عبد الله قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏من صلى صلاة الصبح فهو في ذمة الله فلا يطلبنكم الله من ذمته بشيء، فإنه من يطلبه من ذمته بشيء يدركه، ثم يكبه على وجهه في نار جهنم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
