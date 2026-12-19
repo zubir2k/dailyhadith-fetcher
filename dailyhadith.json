@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "introduction",
-  "chapterId": "2.00",
-  "hadithNumber": "15",
+  "chapterId": "60.00",
+  "hadithNumber": "550",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "2",
-      "chapterTitle": "Repentance",
-      "urn": 1600150,
-      "body": "<p>Anas bin Malik Al-Ansari (MayAllah be pleased with him) the servant of the Messenger of Allah (ﷺ) narrated: Messenger of Allah (ﷺ) said, \"Verily, Allah is more delighted with the repentance of His slave than a person who lost his camel in a desert land and then finds it (unexpectedly)\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/>In another version of Muslim, he said: \"Verily, Allah is more pleased with the repentance of His slave than a person who has his camel in a waterless desert carrying his provision of food and drink and it is lost. He, having lost all hopes (to get that back), lies down in shade and is disappointed about his camel; when all of a sudden he finds that camel standing before him. He takes hold of its reins and then out of boundless joy blurts out: 'O Allah, You are my slave and I am Your Rubb'.He commits this mistake out of extreme joy\".<br/><br/></p>",
+      "chapterNumber": "60",
+      "chapterTitle": "Excellence of Generosity and Spending in a Good cause with Reliance on Allah",
+      "urn": 1605460,
+      "body": "<p>'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with him) reported: the Messenger of Allah (ﷺ) said, \"There are forty kinds of virtue, the highest of which is to gift a (milch) she goat. He who practises any of these virtues, expecting its reward (from Allah) and believing on the verity of the promise made for it, will enter Jannah.\"<br/><br/><b>[Al-Bukhari]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "2",
-      "chapterTitle": "- باب التوبة",
-      "urn": 1700150,
-      "body": "<p>- وعن أبي حمزة أنس بن مالك الأنصارى خادم رسول الله صلى الله عليه وسلم، رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ لله أفرح بتوبة عبده من أحدكم سقط على بعيره وقد أضله في أرض فلاة ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ \nوفى رواية لمسلم‏:‏ لله أشد فرحا بتوبة عبده حين يتوب إليه من أحدكم كان على راحلته بأرض فلاة، فانفلتت منه وعليها طعامه وشرابه فأيس منها، فأتى شجرة فاضطجع في ظلها، وقد أيس من راحلته، فبينما هو كذلك إذا هو بها، قائمة عنده ، فأخذ بخطامها ثم قال من شدة الفرح‏:‏ اللهم أنت عبدي وأنا ربك، أخطأ من شدة الفرح‏\"‏‏.‏</p>",
+      "chapterNumber": "60",
+      "chapterTitle": "- باب الكرم والجود والإنفاق فى وجوه الخير ثقة بالله تعالى",
+      "urn": 1705460,
+      "body": "<p>- وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم “أربعون خصلة أعلاها منيحة العنز ما من عامل يعمل بخصلة منها رجاء ثوابها وتصديق موعودها إلا أدخله الله تعالى بها الجنة” ‏(‏‏(‏رواه البخاري‏.‏ وقد سبق بيان هذا الحديث فى باب بيان كثرة طرق الخير‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
