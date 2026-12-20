@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "1",
-  "chapterId": "95.00",
-  "hadithNumber": "707",
+  "chapterId": "96.00",
+  "hadithNumber": "714",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "95",
-      "chapterTitle": "Excellence of Conveying Glad Tidings and Congratulations",
-      "urn": 1606970,
-      "body": "<p>'Abdullah bin Abu Aufa (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) gave glad tidings to Khadijah (May Allah be pleased with her) about a palace of hollowed pearls in Jannah, free from noise and toil.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "96",
+      "chapterTitle": "Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+      "urn": 1607040,
+      "body": "<p>Salim bin 'Abdullah bin 'Umar (May Allah be pleased with them) reported: When a man was to set out on a journey, 'Abdullah bin 'Umar (May Allah be pleased with them) would say to him: \"Draw near so that I may bid farewell to you as Messenger of Allah (ﷺ) used to bid farewell to us. (The Messenger of Allah (ﷺ) used to say: \"'Astaudi'ullaha dinaka, wa amanataka, wa khawatima 'amalika' (I entrust Allah with your Deen, your trust and your last deeds).\"<br/><br/><b>[At-Tirmidhi]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "95",
-      "chapterTitle": "- باب استحباب التبشير والتهنئة بالخير",
-      "urn": 1707030,
-      "body": "<p>- عن أبي إبراهيم- ويقال أبو محمد، ويقال أبو معاوية- عبد الله بن أبي أوفى رضي الله عنه أن رسول الله صلى الله عليه وسلم بشر خديجة، رضي الله عنها، ببيت في الجنة من قصب ، لا صخب فيه ولا نصب‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏</p>",
+      "chapterNumber": "96",
+      "chapterTitle": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه",
+      "urn": 1707100,
+      "body": "<p>- وعن سالم بن عبد الله بن عمر أن عبد الله بن عمر رضي الله عنهما كان يقول للرجل إذا أراد سفراً‏:‏ ادن مني حتى أودعك كما كان رسول الله صلى الله عليه وسلم يودعنا، فيقول‏:‏ أستودع الله دينك، وأمانتك، وخواتيم عملك‏.‏ ‏(‏‏(‏رواه الترمذي، وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
