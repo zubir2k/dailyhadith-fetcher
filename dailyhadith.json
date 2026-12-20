@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "34.00",
-  "hadithNumber": "277",
+  "bookNumber": "1",
+  "chapterId": "95.00",
+  "hadithNumber": "707",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "34",
-      "chapterTitle": "Recommendations with regard to Women",
-      "urn": 1602740,
-      "body": "<p>Mu'awiyah bin Haidah (May Allah be pleased with him) reported: I asked Messenger of Allah (ﷺ): \"What right can any wife demand of her husband?\" He replied, \"You should give her food when you eat, clothe her when you clothe yourself, not strike her on the face, and do not revile her or separate from her except in the house\".<br/><br/><b>[Abu Dawud, who categorized it as Hasan]</b>.<br/><br/></p>",
+      "chapterNumber": "95",
+      "chapterTitle": "Excellence of Conveying Glad Tidings and Congratulations",
+      "urn": 1606970,
+      "body": "<p>'Abdullah bin Abu Aufa (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) gave glad tidings to Khadijah (May Allah be pleased with her) about a palace of hollowed pearls in Jannah, free from noise and toil.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "34",
-      "chapterTitle": "- باب الوصية بالنساء",
-      "urn": 1702760,
-      "body": "<p>- وعن معاوية بن حيدة رضي الله عنه قال ‏:‏ قلت يا رسول الله صلى الله عليه وسلم ما حق زوجة أحدنا عليه‏؟‏ قال‏:‏ ‏\"‏أن تطعمها إذا طعمت ، وتكسوها إذا اكتسيت ولا تضرب الوجه، ولا تقبح، ولا تهجر إلا في البيت ‏\"‏ حديث حسن رواه أبو داود وقال‏:‏ معنى ‏\"‏لاتقبح‏\"‏ أي ‏:‏ لا تقل قبحك الله‏.‏</p>",
+      "chapterNumber": "95",
+      "chapterTitle": "- باب استحباب التبشير والتهنئة بالخير",
+      "urn": 1707030,
+      "body": "<p>- عن أبي إبراهيم- ويقال أبو محمد، ويقال أبو معاوية- عبد الله بن أبي أوفى رضي الله عنه أن رسول الله صلى الله عليه وسلم بشر خديجة، رضي الله عنها، ببيت في الجنة من قصب ، لا صخب فيه ولا نصب‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏</p>",
       "grades": []
     }
   ]
