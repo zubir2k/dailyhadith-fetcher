@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "introduction",
-  "chapterId": "60.00",
-  "hadithNumber": "550",
+  "chapterId": "34.00",
+  "hadithNumber": "277",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "60",
-      "chapterTitle": "Excellence of Generosity and Spending in a Good cause with Reliance on Allah",
-      "urn": 1605460,
-      "body": "<p>'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with him) reported: the Messenger of Allah (ﷺ) said, \"There are forty kinds of virtue, the highest of which is to gift a (milch) she goat. He who practises any of these virtues, expecting its reward (from Allah) and believing on the verity of the promise made for it, will enter Jannah.\"<br/><br/><b>[Al-Bukhari]</b>.<br/><br/></p>",
+      "chapterNumber": "34",
+      "chapterTitle": "Recommendations with regard to Women",
+      "urn": 1602740,
+      "body": "<p>Mu'awiyah bin Haidah (May Allah be pleased with him) reported: I asked Messenger of Allah (ﷺ): \"What right can any wife demand of her husband?\" He replied, \"You should give her food when you eat, clothe her when you clothe yourself, not strike her on the face, and do not revile her or separate from her except in the house\".<br/><br/><b>[Abu Dawud, who categorized it as Hasan]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "60",
-      "chapterTitle": "- باب الكرم والجود والإنفاق فى وجوه الخير ثقة بالله تعالى",
-      "urn": 1705460,
-      "body": "<p>- وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم “أربعون خصلة أعلاها منيحة العنز ما من عامل يعمل بخصلة منها رجاء ثوابها وتصديق موعودها إلا أدخله الله تعالى بها الجنة” ‏(‏‏(‏رواه البخاري‏.‏ وقد سبق بيان هذا الحديث فى باب بيان كثرة طرق الخير‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "34",
+      "chapterTitle": "- باب الوصية بالنساء",
+      "urn": 1702760,
+      "body": "<p>- وعن معاوية بن حيدة رضي الله عنه قال ‏:‏ قلت يا رسول الله صلى الله عليه وسلم ما حق زوجة أحدنا عليه‏؟‏ قال‏:‏ ‏\"‏أن تطعمها إذا طعمت ، وتكسوها إذا اكتسيت ولا تضرب الوجه، ولا تقبح، ولا تهجر إلا في البيت ‏\"‏ حديث حسن رواه أبو داود وقال‏:‏ معنى ‏\"‏لاتقبح‏\"‏ أي ‏:‏ لا تقل قبحك الله‏.‏</p>",
       "grades": []
     }
   ]
