@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "17",
-  "chapterId": "254.00",
-  "hadithNumber": "1514",
+  "chapterId": "331.00",
+  "hadithNumber": "1742",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "254",
-      "chapterTitle": "The Prohibition of Backbiting and the Commandment of Guarding one's Tongue",
-      "urn": 1623150,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: I heard the Prophet (ﷺ) saying, \"A person utters a word thoughtlessly (i.e., without thinking about its being good or not) and, as a result of this, he will fall down into the fire of Hell deeper than the distance between the east and the west.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "331",
+      "chapterTitle": "Prohibition of Describing the Charms of a Woman to a man without a valid reason approved by the Shari'ah",
+      "urn": 1625430,
+      "body": "<p>Ibn Mas'ud (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"No woman should touch another woman's body and then describe the details of her figure to her husband in such a manner as if he was looking at her.\"<br/><br/><b>[Al- Bukhari]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "254",
-      "chapterTitle": "باب تحريم الغيبة والأمر بحفظ اللسان",
-      "urn": 1715040,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه أنه سمع النبي صلى الله عليه وسلم يقول‏:‏ “إن العبد ليتكلم بالكلمة ما يتبين فيها يزل بها إلى النار أبعد مما بين المشرق والمغرب‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ‏\n‏ومعني‏:‏ ‏ ‏يتبين‏ ‏ يتفكر أنها خير أم لا.‏</p>",
+      "chapterNumber": "331",
+      "chapterTitle": "- باب النهي عن وصف محاسن المرأة لرجل إلا أن يحتاج إلى ذلك لغرض شرعي كنكاحها ونحوه",
+      "urn": 1717320,
+      "body": "<p>- عن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏لا تباشر المرأة المرأة، فتصفها لزوجها كأنه ينظر إليها‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
