@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "27.00",
-  "hadithNumber": "225",
+  "bookNumber": "10",
+  "chapterId": "233.00",
+  "hadithNumber": "1273",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "27",
-      "chapterTitle": "Reverence towards the Sanctity of the Muslims",
-      "urn": 1602220,
-      "body": "<p>Abu Hurairah (May Allah bepleased with him) reported: The Prophet (ﷺ) kissed his grandson Al-Hasan bin 'Ali (May Allah bepleased with them) in the presence of Al-Aqra' bin Habis. Thereupon he remarked: \"I have ten children and I have never kissed any one of them.\" Messenger of Allah (ﷺ) looked at him and said, \"He who does not show mercy to others will not be shown mercy\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "233",
+      "chapterTitle": "The Obligation of Hajj (Pilgrimage) and its Excellence",
+      "urn": 1611430,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Prophet (ﷺ) was asked: \"Which deed is the best?\" He (ﷺ) replied, \"Faith in Allah and His Messenger.\" Then he was asked: \"What is next?\" He replied, \"Jihad (holy fighting) in the Cause of Allah.\" Then he was asked, \"What is after that?\" He (ﷺ) replied, \"Hajj Mabrur (an accepted pilgrimage).\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "27",
-      "chapterTitle": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم",
-      "urn": 1702240,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه قال‏:‏ قبل النبي الحسن بن علي رضي الله عنهما، وعنده الأقرع بن حابس، فقال الأقرع‏:‏ إن لي عشرة من الولد ما قبلت منهم أحدًا‏.‏ فنظر إليه رسول الله صلى الله عليه وسلم فقال‏:‏ “من لا يرحم لا يرحم” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏</p>",
+      "chapterNumber": "233",
+      "chapterTitle": "- باب وجوب الحج وفضله",
+      "urn": 1712630,
+      "body": "<p>- وعنه قال‏:‏ سئل النبي صلى الله عليه وسلم أي العمل أفضل‏؟‏ قال‏:‏ ‏\"‏إيمان بالله ورسوله‏\"‏ قيل‏:‏ ثم ماذا‏؟‏ قال‏:‏ ‏\"‏الجهاد في سبيل الله‏\"‏ قيل ثم ماذا‏؟‏ قال‏:‏ ‏\"‏حج مبرور‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ \n‏\"‏المبرور‏\"‏ هو الذي لا يرتكب صاحبه فيه معصية‏.‏</p>",
       "grades": []
     }
   ]
