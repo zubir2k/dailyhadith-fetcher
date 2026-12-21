@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "10",
-  "chapterId": "233.00",
-  "hadithNumber": "1273",
+  "bookNumber": "11",
+  "chapterId": "234.00",
+  "hadithNumber": "1325",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "233",
-      "chapterTitle": "The Obligation of Hajj (Pilgrimage) and its Excellence",
-      "urn": 1611430,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Prophet (ﷺ) was asked: \"Which deed is the best?\" He (ﷺ) replied, \"Faith in Allah and His Messenger.\" Then he was asked: \"What is next?\" He replied, \"Jihad (holy fighting) in the Cause of Allah.\" Then he was asked, \"What is after that?\" He (ﷺ) replied, \"Hajj Mabrur (an accepted pilgrimage).\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "234",
+      "chapterTitle": "Obligation of Jihad",
+      "urn": 1611950,
+      "body": "<p>Sahl bin Sa'd (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) said, \"Supplications at two times are never turned down (or said, \"Are seldom turned down\"), a supplication after the Adhan has been proclaimed, and a supplication during the battle combating the enemy.\"<br/><br/><b>[Abu Dawud]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "233",
-      "chapterTitle": "- باب وجوب الحج وفضله",
-      "urn": 1712630,
-      "body": "<p>- وعنه قال‏:‏ سئل النبي صلى الله عليه وسلم أي العمل أفضل‏؟‏ قال‏:‏ ‏\"‏إيمان بالله ورسوله‏\"‏ قيل‏:‏ ثم ماذا‏؟‏ قال‏:‏ ‏\"‏الجهاد في سبيل الله‏\"‏ قيل ثم ماذا‏؟‏ قال‏:‏ ‏\"‏حج مبرور‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ \n‏\"‏المبرور‏\"‏ هو الذي لا يرتكب صاحبه فيه معصية‏.‏</p>",
+      "chapterNumber": "234",
+      "chapterTitle": "- باب وجوب الجهاد وفضل الغدوة والروحة",
+      "urn": 1713150,
+      "body": "<p>- وعن سهل بن سعد رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏\"‏ثنتان لا تردان، أو قلما تردان‏:‏ الدعاء عند النداء وعند البأس حين يلحم بعضهم بعضًا‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
