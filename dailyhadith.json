@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "11",
-  "chapterId": "236.00",
-  "hadithNumber": "1358",
+  "bookNumber": "17",
+  "chapterId": "359.00",
+  "hadithNumber": "1786",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "236",
-      "chapterTitle": "The Merit of Emancipation of Slaves",
-      "urn": 1612270,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) said, \"He who sets free a Muslim slave, Allah will deliver from the fire of Hell every limb of his body in return for every limb of the slave's body, even his private parts.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "359",
+      "chapterTitle": "Undesirability of Rejecting the Gift of Perfume",
+      "urn": 1625870,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"He who is presented with a flower of sweet basil should not reject it, because it is light in weight and pleasant in odour.\"<br/><br/><b>[Muslim]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "236",
-      "chapterTitle": "- باب فضل العتق",
-      "urn": 1713480,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏من أعتق رقبة مسلمة أعتق الله بكل عضو منه عضوًا منه من النار حتى فرجه بفرجه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
+      "chapterNumber": "359",
+      "chapterTitle": "- باب كراهة رد الريحان لغير عذر",
+      "urn": 1717750,
+      "body": "<p>- عن أبي هريرة رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “من عرض عليه ريحان، فلا يرده، فإنه خفيف المحمل طيب الريح‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
