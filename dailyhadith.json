@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
   "bookNumber": "17",
-  "chapterId": "331.00",
-  "hadithNumber": "1742",
+  "chapterId": "311.00",
+  "hadithNumber": "1703",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "331",
-      "chapterTitle": "Prohibition of Describing the Charms of a Woman to a man without a valid reason approved by the Shari'ah",
-      "urn": 1625430,
-      "body": "<p>Ibn Mas'ud (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"No woman should touch another woman's body and then describe the details of her figure to her husband in such a manner as if he was looking at her.\"<br/><br/><b>[Al- Bukhari]</b>.<br/><br/></p>",
+      "chapterNumber": "311",
+      "chapterTitle": "Undesirability of Entering the Mosque after Eating raw Onion or Garlic",
+      "urn": 1625040,
+      "body": "<p>Jabir (May Allah be pleased with him) said: The Prophet (ﷺ) said, \"He who has eaten garlic or onion should keep away from us or our mosques.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/>The narration in Muslim is: \"He who has eaten onion or garlic or leek should not approach our mosque, because the angels are also offended by the strong smells) that offend the children of Adam.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "331",
-      "chapterTitle": "- باب النهي عن وصف محاسن المرأة لرجل إلا أن يحتاج إلى ذلك لغرض شرعي كنكاحها ونحوه",
-      "urn": 1717320,
-      "body": "<p>- عن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏لا تباشر المرأة المرأة، فتصفها لزوجها كأنه ينظر إليها‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "311",
+      "chapterTitle": "- باب النهي من أكل ثومًا أو بصلا أو كراثًا أو غيره مما له رائحة كريهة عن دخول المسجد قبل زوال رائحته إلا لضرورة",
+      "urn": 1716930,
+      "body": "<p>- وعن جابر رضي الله عنه قال‏:‏ قال النبي صلى الله عليه وسلم ‏:‏ ‏\"‏من أكل ثومًا أو بصلا فليعتزلنا، أو فليعتزل مسجدنا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ \nوفي رواية لمسلم‏:‏ ‏\"‏من أكل البصل، والثوم، الكراث، فلا يقربن مسجدنا، فإن الملائكة تتأذى مما يتأذى منه بنو آدم‏\"‏‏.‏</p>",
       "grades": []
     }
   ]
