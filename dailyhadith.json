@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "5",
-  "chapterId": "137.00",
-  "hadithNumber": "865",
+  "bookNumber": "2",
+  "chapterId": "109.00",
+  "hadithNumber": "751",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "137",
-      "chapterTitle": "A man sayinig salam to his wife or a mahram woman or non-mahrmam woman or women not fearing tribulation by them and giving them salam with this condition",
-      "urn": 1608170,
-      "body": "<p>Asma bint Yazid (May Allah be pleased with her) reported: The Prophet (ﷺ) passed by us when we were with a party of women, and he greeted us with salam.<br/><br/><b>[Abu Dawud and At-Tirmidhi who classified it as Hasan]</b>. This is the wording of Abu Dawud.\n<br/><br/>\nIn At-Tirmidhi: that the Messenger of Allah (ﷺ) passed through the Masjid one day, and a group of women were sitting, so he motioned his hand with the salam.</p>",
+      "chapterNumber": "109",
+      "chapterTitle": "Excellence of Eating with Three Fingers and Licking Them",
+      "urn": 1607290,
+      "body": "<p>Jabir (May Allah be pleased with him) reported: The Messenger of Allah (ﷺ) said, \"Satan appears at every thing done by you; he appears even at one's dinner. When a morsel of any of you falls, he should pick it up and remove any dirt on it, and then eat it. He should not leave it for Satan, nor should he wipe his hand with the towel until he has licked his fingers, for he does not know in what portion of the food the blessing lies.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "137",
-      "chapterTitle": "- باب سلام الرجل على زوجته والمرأة من محارمه وعلى أجنبية وأجنبيات لا يخاف الفتنة بهن وسلامهن بهذا الشرط",
-      "urn": 1708580,
-      "body": "<p>- وعن أسماء بنت يزيد رضي الله عنه قالت‏:‏ مر علينا النبي صلى الله عليه وسلم في نسوة فسلم علينا‏.‏ \n‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن، وهذا لفظ أبي داود))\n<br/><br/>ولفظ الترمذي‏:‏ أن رسول الله صلى الله عليه وسلم مر في المسجد يومًا، وعصبة من النساء قعود، فألوى بيده بالتسليم‏‏‏.‏</p>",
+      "chapterNumber": "109",
+      "chapterTitle": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها",
+      "urn": 1707460,
+      "body": "<p>- وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏إن الشيطان يحضر أحدكم عند كل شئ من شأنه، حتى يحضره عند طعامه؛ فإذا سقطت لقمة أحدكم فليأخذها فليمط ما كان بها من أذى، ثم ليأكلها ولا يدعها للشيطان، فإذا فرغ فليلعق أصابعه؛ فإنه لا يدرى في أي طعامه البركة‏\"‏‏‏.‏‏‏((رواه مسلم))‏</p>",
       "grades": []
     }
   ]
