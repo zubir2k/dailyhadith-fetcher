@@ -1,34 +1,24 @@
 {
-  "collection": "adab",
-  "bookNumber": "31",
-  "chapterId": "288.00",
-  "hadithNumber": "670",
+  "collection": "riyadussalihin",
+  "bookNumber": "18",
+  "chapterId": "370.00",
+  "hadithNumber": "1834",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "288",
-      "chapterTitle": "The supplications of the Prophet, may Allah bless",
-      "urn": 2206560,
-      "body": "<p>'Umar said, \"The Prophet, may Allah bless him and grant him peace,\nused to seek refuge from five things: laziness, miserliness, bad pride,\nthe trial of what is in the breast, and the punishment of the grave.\"</p>",
-      "grades": [
-        {
-          "graded_by": "Al-Albani",
-          "grade": "Da'if"
-        }
-      ]
+      "chapterNumber": "370",
+      "chapterTitle": "Ahadith about Dajjal and Portents of the Hour",
+      "urn": 1616240,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Prophet (ﷺ) said, \"A believer should not be stung twice from the same hole.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "288",
-      "chapterTitle": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم",
-      "urn": 2306680,
-      "body": "<p>حَدَّثَنَا عُبَيْدُ اللهِ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عُمَرَ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَعَوَّذُ مِنَ الْخَمْسِ‏:‏ مِنَ الْكَسَلِ، وَالْبُخْلِ، وَسُوءِ الْكِبَرِ، وَفِتْنَةِ الصَّدْرِ، وَعَذَابِ الْقَبْرِ‏.‏</p>",
-      "grades": [
-        {
-          "graded_by": "الألباني",
-          "grade": "ضـعـيـف"
-        }
-      ]
+      "chapterNumber": "370",
+      "chapterTitle": "باب أحاديث الدجال وأشراط الساعة وغيرها",
+      "urn": 1718220,
+      "body": "<p>- وعن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏لا يلدغ المؤمن من جحر مرتين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
+      "grades": []
     }
   ]
 }
