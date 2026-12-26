@@ -1,24 +1,34 @@
 {
-  "collection": "riyadussalihin",
-  "bookNumber": "18",
-  "chapterId": "370.00",
-  "hadithNumber": "1834",
+  "collection": "adab",
+  "bookNumber": "42",
+  "chapterId": "444.00",
+  "hadithNumber": "972",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "370",
-      "chapterTitle": "Ahadith about Dajjal and Portents of the Hour",
-      "urn": 1616240,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Prophet (ﷺ) said, \"A believer should not be stung twice from the same hole.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
-      "grades": []
+      "chapterNumber": "444",
+      "chapterTitle": "Kissing the hand",
+      "urn": 2209260,
+      "body": "<p>Ibn 'Umar said, \"We were on a raid and the people fled. We said,\n'How can we meet the Prophet, may Allah bless him and grant him peace,\nwhen we have run away? It has been revealed, \"unless he is withdrawing\nto rejoin the fight\" (8:16).\" We said, 'We will not go to Madina and\nthen no one will see us.' Then we said, 'Perhaps we should go.' The Prophet,\nmay Allah bless him and grant him peace, came from the Fajr prayer and\nwe said, 'We fled.' He said, 'You are those rejoining the fight.\"' We kissed\nhis hand. He said, 'I am your group.*'\"</p>",
+      "grades": [
+        {
+          "graded_by": "Al-Albani",
+          "grade": "Da'if"
+        }
+      ]
     },
     {
       "lang": "ar",
-      "chapterNumber": "370",
-      "chapterTitle": "باب أحاديث الدجال وأشراط الساعة وغيرها",
-      "urn": 1718220,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏لا يلدغ المؤمن من جحر مرتين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏</p>",
-      "grades": []
+      "chapterNumber": "444",
+      "chapterTitle": "بَابُ تَقْبِيلِ الْيَدِ",
+      "urn": 2309700,
+      "body": "<p>حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنِ ابْنِ عُمَرَ قَالَ‏:‏ كُنَّا فِي غَزْوَةٍ، فَحَاصَ النَّاسُ حَيْصَةً، قُلْنَا‏:‏ كَيْفَ نَلْقَى النَّبِيَّ صلى الله عليه وسلم وَقَدْ فَرَرْنَا‏؟‏ فَنَزَلَتْ‏:‏ ‏{‏إِلاَّ مُتَحَرِّفًا لِقِتَالٍ‏}‏، فَقُلْنَا‏:‏ لاَ نَقْدِمُ الْمَدِينَةَ، فَلاَ يَرَانَا أَحَدٌ، فَقُلْنَا‏:‏ لَوْ قَدِمْنَا، فَخَرَجَ النَّبِيُّ صلى الله عليه وسلم مِنْ صَلاَةِ الْفَجْرِ، قُلْنَا‏:‏ نَحْنُ الْفَرَّارُونَ، قَالَ‏:‏ أَنْتُمُ الْعَكَّارُونَ، فَقَبَّلْنَا يَدَهُ، قَالَ‏:‏ أَنَا فِئَتُكُمْ‏.‏</p>",
+      "grades": [
+        {
+          "graded_by": "الألباني",
+          "grade": "ضـعـيـف"
+        }
+      ]
     }
   ]
 }
