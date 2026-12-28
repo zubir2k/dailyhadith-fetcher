@@ -1,34 +1,24 @@
 {
-  "collection": "adab",
-  "bookNumber": "20",
-  "chapterId": "174.00",
-  "hadithNumber": "374",
+  "collection": "riyadussalihin",
+  "bookNumber": "introduction",
+  "chapterId": "16.00",
+  "hadithNumber": "163",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "174",
-      "chapterTitle": "The most merciful of those in the earth",
-      "urn": 2203740,
-      "body": "<p>Abu Hurayra said, \"I heard the Prophet, may Allah bless him and\ngrant him peace, the truthful confirmed one, Abu'l-Qasim, may Allah bless\nhim and grant him peace, say, 'Mercy is only removed from the one who is\ndestined for wretchedness.\"</p>",
-      "grades": [
-        {
-          "graded_by": "Al-Albani",
-          "grade": "Hasan"
-        }
-      ]
+      "chapterNumber": "16",
+      "chapterTitle": "Observing the Sunnah and the manners of its obedience",
+      "urn": 1601620,
+      "body": "<p>Jabir (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"My parable and that of yours is like a man who kindled a fire. When it has illuminated all around him, the moths and grasshoppers began to fall therein. He tried to push them away, but they overcame him and jumped into it. I am catching hold of your waists ties (to save you) from fire, but you slip away from my hands\".<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "174",
-      "chapterTitle": "بَابُ ارْحَمْ مَنْ فِي الأَرْضِ",
-      "urn": 2303720,
-      "body": "<p>حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، سَمِعْتُ أَبَا عُثْمَانَ مَوْلَى الْمُغِيرَةِ بْنِ شُعْبَةَ يَقُولُ‏:‏ سَمِعْتُ أَبَا هُرَيْرَةَ يَقُولُ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم الصَّادِقَ الْمَصْدُوقَ أَبَا الْقَاسِمِ صلى الله عليه وسلم يَقُولُ‏:‏ لاَ تُنْزَعُ الرَّحْمَةُ إِلا مِنْ شَقِيٍّ‏.‏</p>",
-      "grades": [
-        {
-          "graded_by": "الألباني",
-          "grade": "حـسـن"
-        }
-      ]
+      "chapterNumber": "16",
+      "chapterTitle": "- باب الأمر بالمحافظة على السنة وآدابهـا",
+      "urn": 1701620,
+      "body": "<p>- الثامن‏:‏ عن جابر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏\"‏مثلي ومثلكم كمثل رجل أوقد ناراً فجعل الجنادب والفراش يقعن فيها وهو يذبهن عنها وأنا آخذ بحجزكم عن النار، وأنتم تفلتون من يدي‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "grades": []
     }
   ]
 }
