@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "16.00",
-  "hadithNumber": "163",
+  "bookNumber": "8",
+  "chapterId": "205.00",
+  "hadithNumber": "1133",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "16",
-      "chapterTitle": "Observing the Sunnah and the manners of its obedience",
-      "urn": 1601620,
-      "body": "<p>Jabir (May Allah be pleased with him) reported: Messenger of Allah (ﷺ) said, \"My parable and that of yours is like a man who kindled a fire. When it has illuminated all around him, the moths and grasshoppers began to fall therein. He tried to push them away, but they overcame him and jumped into it. I am catching hold of your waists ties (to save you) from fire, but you slip away from my hands\".<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "205",
+      "chapterTitle": "Witr Prayer, its Time and Ruling",
+      "urn": 1621770,
+      "body": "<p>'Aishah (May Allah be pleased with her) reported: The Messenger of Allah (ﷺ) observed Witr prayer in every part of night at the beginning, middle and at the last part. He (ﷺ), however, would finish his Witr prayer before dawn.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "16",
-      "chapterTitle": "- باب الأمر بالمحافظة على السنة وآدابهـا",
-      "urn": 1701620,
-      "body": "<p>- الثامن‏:‏ عن جابر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏\"‏مثلي ومثلكم كمثل رجل أوقد ناراً فجعل الجنادب والفراش يقعن فيها وهو يذبهن عنها وأنا آخذ بحجزكم عن النار، وأنتم تفلتون من يدي‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
+      "chapterNumber": "205",
+      "chapterTitle": "- باب الحث على صلاة الوتر وبيان أنه سنة مؤكدة وبيان وقته‏:",
+      "urn": 1711230,
+      "body": "<p>- وعن عائشة رضي الله عنها قالت‏:‏ من كل الليل قد أوتر رسول الله صلى الله عليه وسلم‏:‏ من أول الليل ومن أوسطه، ومن آخره‏.‏ وانتهى وتره إلى السحر‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
       "grades": []
     }
   ]
