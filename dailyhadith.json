@@ -1,24 +1,34 @@
 {
-  "collection": "riyadussalihin",
-  "bookNumber": "17",
-  "chapterId": "254.00",
-  "hadithNumber": "1523",
+  "collection": "adab",
+  "bookNumber": "36",
+  "chapterId": "381.00",
+  "hadithNumber": "858",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "254",
-      "chapterTitle": "The Prohibition of Backbiting and the Commandment of Guarding one's Tongue",
-      "urn": 1623240,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"Do you know what is backbiting?\" The Companions said: \"Allah and His Messenger know better.\" Thereupon he said, \"Backbiting is talking about your (Muslim) brother in a manner which he dislikes.\" It was said to him: \"What if my (Muslim) brother is as I say.\" He said, \"If he is actually as you say, then that is backbiting; but if that is not in him, that is slandering.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
-      "grades": []
+      "chapterNumber": "381",
+      "chapterTitle": "There is some wisdom in poetry",
+      "urn": 2208140,
+      "body": "<p>Ubayy ibn Ka'b mentioned that the Messenger of Allah, may Allah\nbless him and grant him peace, said, \"There is some wisdom in poetry.\"</p>",
+      "grades": [
+        {
+          "graded_by": "Al-Albani",
+          "grade": "Sahih"
+        }
+      ]
     },
     {
       "lang": "ar",
-      "chapterNumber": "254",
-      "chapterTitle": "باب تحريم الغيبة والأمر بحفظ اللسان",
-      "urn": 1715130,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “أتدرون ما الغيبة‏؟‏” قالوا‏:‏ الله ورسوله أعلم قال‏:‏ ‏\"‏ذكرك أخاك بما يكره‏\"‏ قيل‏:‏ أفرأيت إن كان في أخي ما أقول‏؟‏ قال‏:‏ ‏\"‏إن كان فيه ما تقول، فقد اغتبته، وإن لم يكن فيه ما تقول فقد بهته”‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
-      "grades": []
+      "chapterNumber": "381",
+      "chapterTitle": "بَابُ مِنَ الشِّعْرِ حِكْمَةٌ",
+      "urn": 2308560,
+      "body": "<p>حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ‏:‏ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ قَالَ‏:‏ أَخْبَرَنِي أَبُو بَكْرِ بْنُ عَبْدِ الرَّحْمَنِ، أَنَّ مَرْوَانَ بْنَ الْحَكَمِ أَخْبَرَهُ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ الأَسْوَدِ بْنِ عَبْدِ يَغُوثَ أَخْبَرَهُ، أَنَّ أُبَيَّ بْنَ كَعْبٍ أَخْبَرَهُ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ إِنَّ مِنَ الشِّعْرِ حِكْمَةً‏.‏</p>",
+      "grades": [
+        {
+          "graded_by": "الألباني",
+          "grade": "صـحـيـح"
+        }
+      ]
     }
   ]
 }
