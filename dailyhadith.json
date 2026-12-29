@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "7",
-  "chapterId": "171.00",
-  "hadithNumber": "976",
+  "bookNumber": "17",
+  "chapterId": "254.00",
+  "hadithNumber": "1523",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "171",
-      "chapterTitle": "Glorification of Allah by a Traveler while Ascending and Descending",
-      "urn": 1620210,
-      "body": "<p>Ibn 'Umar (May Allah be pleased with them) reported: Whenever the Prophet (ﷺ) and his army ascended a height, they would proclaim: \"Allahu Akbar (Allah is Greatest),\" and when they climbed down, they would proclaim: \"Subhan Allah (Allah is free from imperfection).\"<br/><br/><b>[Abu Dawud]</b>.<br/><br/></p>",
+      "chapterNumber": "254",
+      "chapterTitle": "The Prohibition of Backbiting and the Commandment of Guarding one's Tongue",
+      "urn": 1623240,
+      "body": "<p>Abu Hurairah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"Do you know what is backbiting?\" The Companions said: \"Allah and His Messenger know better.\" Thereupon he said, \"Backbiting is talking about your (Muslim) brother in a manner which he dislikes.\" It was said to him: \"What if my (Muslim) brother is as I say.\" He said, \"If he is actually as you say, then that is backbiting; but if that is not in him, that is slandering.\"<br/><br/><b>[Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "171",
-      "chapterTitle": "- باب تكبير المسافر إذا صعد الثنايا وشبهها وتسبيحه إذا هبط الأودية ونحوها والنهي عن المبالغة برفع الصوت بالتكبير ونحوه",
-      "urn": 1709670,
-      "body": "<p>- وعن ابن عمر رضي الله عنهما قال‏:‏ كان النبي صلى الله عليه وسلم وجيوشه إذا علو الثنايا كبروا، وإذا هبطوا سبحوا‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏.‏</p>",
+      "chapterNumber": "254",
+      "chapterTitle": "باب تحريم الغيبة والأمر بحفظ اللسان",
+      "urn": 1715130,
+      "body": "<p>- وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “أتدرون ما الغيبة‏؟‏” قالوا‏:‏ الله ورسوله أعلم قال‏:‏ ‏\"‏ذكرك أخاك بما يكره‏\"‏ قيل‏:‏ أفرأيت إن كان في أخي ما أقول‏؟‏ قال‏:‏ ‏\"‏إن كان فيه ما تقول، فقد اغتبته، وإن لم يكن فيه ما تقول فقد بهته”‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
