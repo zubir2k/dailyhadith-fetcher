@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "3.00",
-  "hadithNumber": "37",
+  "bookNumber": "7",
+  "chapterId": "171.00",
+  "hadithNumber": "976",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "3",
-      "chapterTitle": "Patience and Perseverance",
-      "urn": 1600370,
-      "body": "<p>Abu Sa'id and Abu Hurairah (May Allah be pleased with him) reported that the Prophet (ﷺ) said: \"Never a believer is stricken with a discomfort, an illness, an anxiety, a grief or mental worry or even the pricking of a thorn but Allah will expiate his sins on account of his patience\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "171",
+      "chapterTitle": "Glorification of Allah by a Traveler while Ascending and Descending",
+      "urn": 1620210,
+      "body": "<p>Ibn 'Umar (May Allah be pleased with them) reported: Whenever the Prophet (ﷺ) and his army ascended a height, they would proclaim: \"Allahu Akbar (Allah is Greatest),\" and when they climbed down, they would proclaim: \"Subhan Allah (Allah is free from imperfection).\"<br/><br/><b>[Abu Dawud]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "3",
-      "chapterTitle": "- باب الصبر",
-      "urn": 1700370,
-      "body": "<p>- وعن أبي سعيد وأبي هريرة رضي الله عنهما عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى ولا غم، حتى الشوكة يشاكها إلا كفر الله بها من خطاياه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ \n<br/>\n'‏و‏ ‏الوصب‏ ‏':‏ المرض .‏</p>",
+      "chapterNumber": "171",
+      "chapterTitle": "- باب تكبير المسافر إذا صعد الثنايا وشبهها وتسبيحه إذا هبط الأودية ونحوها والنهي عن المبالغة برفع الصوت بالتكبير ونحوه",
+      "urn": 1709670,
+      "body": "<p>- وعن ابن عمر رضي الله عنهما قال‏:‏ كان النبي صلى الله عليه وسلم وجيوشه إذا علو الثنايا كبروا، وإذا هبطوا سبحوا‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏.‏</p>",
       "grades": []
     }
   ]
