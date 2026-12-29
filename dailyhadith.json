@@ -1,28 +1,23 @@
 {
-  "collection": "shamail",
-  "bookNumber": "16",
-  "chapterId": "16.00",
-  "hadithNumber": "114",
+  "collection": "riyadussalihin",
+  "bookNumber": "introduction",
+  "chapterId": "3.00",
+  "hadithNumber": "37",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": null,
-      "chapterTitle": null,
-      "urn": 1801080,
-      "body": "<p>'Amr ibn Huraith reported that his father said:\n\"I saw a black turban on the head of Allah’s Messenger (Allah bless him and give him peace).”</p>",
-      "grades": [
-        {
-          "graded_by": "Zubair `Aliza'i",
-          "grade": "Sahih"
-        }
-      ]
+      "chapterNumber": "3",
+      "chapterTitle": "Patience and Perseverance",
+      "urn": 1600370,
+      "body": "<p>Abu Sa'id and Abu Hurairah (May Allah be pleased with him) reported that the Prophet (ﷺ) said: \"Never a believer is stricken with a discomfort, an illness, an anxiety, a grief or mental worry or even the pricking of a thorn but Allah will expiate his sins on account of his patience\".<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": null,
-      "chapterTitle": null,
-      "urn": 1901150,
-      "body": "<p>حَدَّثَنَا ابْنُ أَبِي عُمَرَ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ مُسَاوِرٍ الْوَرَّاقِ، عَنْ جَعْفَرِ بْنِ عَمْرِو بْنِ حُرَيْثٍ، عَنْ أَبِيهِ، قَالَ‏:‏ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَخْطُبُ عَلَى الْمِنْبَرِ، وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ‏.‏</p>",
+      "chapterNumber": "3",
+      "chapterTitle": "- باب الصبر",
+      "urn": 1700370,
+      "body": "<p>- وعن أبي سعيد وأبي هريرة رضي الله عنهما عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ما يصيب المسلم من نصب ولا وصب ولا هم ولا حزن ولا أذى ولا غم، حتى الشوكة يشاكها إلا كفر الله بها من خطاياه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ \n<br/>\n'‏و‏ ‏الوصب‏ ‏':‏ المرض .‏</p>",
       "grades": []
     }
   ]
