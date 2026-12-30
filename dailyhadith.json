@@ -1,34 +1,24 @@
 {
-  "collection": "adab",
-  "bookNumber": "36",
-  "chapterId": "381.00",
-  "hadithNumber": "858",
+  "collection": "riyadussalihin",
+  "bookNumber": "17",
+  "chapterId": "366.00",
+  "hadithNumber": "1800",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "381",
-      "chapterTitle": "There is some wisdom in poetry",
-      "urn": 2208140,
-      "body": "<p>Ubayy ibn Ka'b mentioned that the Messenger of Allah, may Allah\nbless him and grant him peace, said, \"There is some wisdom in poetry.\"</p>",
-      "grades": [
-        {
-          "graded_by": "Al-Albani",
-          "grade": "Sahih"
-        }
-      ]
+      "chapterNumber": "366",
+      "chapterTitle": "Prohibition of observing silence from Dawn till Night",
+      "urn": 1626010,
+      "body": "<p>'Ali (May Allah be pleased with him) said: I have retained in my memory the saying of the Messenger of Allah (ﷺ) that: \"No one is considered an orphan after he has attained the age of maturity; and it is unlawful to remain silent from dawn till night.\"<br/><br/><b>[Abu Dawud with Hasan (good) Isnad]</b>.</p>",
+      "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "381",
-      "chapterTitle": "بَابُ مِنَ الشِّعْرِ حِكْمَةٌ",
-      "urn": 2308560,
-      "body": "<p>حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ‏:‏ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ قَالَ‏:‏ أَخْبَرَنِي أَبُو بَكْرِ بْنُ عَبْدِ الرَّحْمَنِ، أَنَّ مَرْوَانَ بْنَ الْحَكَمِ أَخْبَرَهُ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ الأَسْوَدِ بْنِ عَبْدِ يَغُوثَ أَخْبَرَهُ، أَنَّ أُبَيَّ بْنَ كَعْبٍ أَخْبَرَهُ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ إِنَّ مِنَ الشِّعْرِ حِكْمَةً‏.‏</p>",
-      "grades": [
-        {
-          "graded_by": "الألباني",
-          "grade": "صـحـيـح"
-        }
-      ]
+      "chapterNumber": "366",
+      "chapterTitle": "- باب النهي عن صمت يوم إلى الليل",
+      "urn": 1717890,
+      "body": "<p>- عن عليّ رضي الله عنه قال‏:‏ حفظت عن رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏لا يتم بعد احتلام، ولا صمات يوم إلى الليل‏\"‏‏.‏ \nقال الخطابي في تفسير هذا الحديث‏:‏ كان من نسك الجاهلية الصمات، فنهوا في الإسلام عن ذلك، وأمروا بالذكر والحديث بالخير‏.‏</p>",
+      "grades": []
     }
   ]
 }
