@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "1",
-  "chapterId": "93.00",
-  "hadithNumber": "703",
+  "bookNumber": "introduction",
+  "chapterId": "71.00",
+  "hadithNumber": "603",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "93",
-      "chapterTitle": "Excellence of Walking Solemnly (Towards the Mosque) to Perform As-Salat (The Prayer) and Other Religious Duties",
-      "urn": 1606930,
-      "body": "<p>Abu Hurairah (May Allah be pleased with him) reported: I heard the Messenger of Allah (ﷺ) saying, \"When the Iqamah are pronounced, do not come to it running, you should walk calmly with tranquillity to join the congregation. Then join in what you catch for and complete what you miss.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/>In Muslim it is added: Messenger of Allah (ﷺ) said, \"For when one of you is walking for Salat, he is, in fact, engaged in Salat.\"<br/><br/></p>",
+      "chapterNumber": "71",
+      "chapterTitle": "Modesty and Courtesy towards the Believers",
+      "urn": 1605970,
+      "body": "<p>Anas (May Allah be pleased with him) passed by some children and greeted them (by saying As-salamu 'alaikum to them). Then he said: The Prophet (ﷺ) used to do the same.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "93",
-      "chapterTitle": "- باب الندب إلى إتيان الصلاة والعلم ونحوهما من العبادات بالسكينة والوقار",
-      "urn": 1706990,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “إذا أقيمت الصلاة، فلا تأتوها وأنتم تسعون، وأتوها وأنتم تمشون، وعليكم السكينة، فما أدركتم فصلوا، وما فاتكم فأتموا” ‏(‏‏(‏متفق عليه‏)‏‏)‏ زاد مسلم في رواية له‏:‏ ‏\"‏فإن أحدكم إذا كان يعمد إلى الصلاة فهو في صلاة‏\"‏‏.‏</p>",
+      "chapterNumber": "71",
+      "chapterTitle": "- باب التواضع وخفض الجناح للمؤمنين",
+      "urn": 1705990,
+      "body": "<p>- وعن أنس رضي الله عنه أنه مر على صبيان فسلم عليهم وقال‏:‏ كان النبي صلى الله عليه وسلم يفعله‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
       "grades": []
     }
   ]
