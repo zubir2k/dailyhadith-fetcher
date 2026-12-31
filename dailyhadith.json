@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "introduction",
-  "chapterId": "71.00",
-  "hadithNumber": "603",
+  "bookNumber": "8",
+  "chapterId": "182.00",
+  "hadithNumber": "1004",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "71",
-      "chapterTitle": "Modesty and Courtesy towards the Believers",
-      "urn": 1605970,
-      "body": "<p>Anas (May Allah be pleased with him) passed by some children and greeted them (by saying As-salamu 'alaikum to them). Then he said: The Prophet (ﷺ) used to do the same.<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "182",
+      "chapterTitle": "The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
+      "urn": 1620470,
+      "body": "<p>Abu Hurairah (may Allah be pleased with him) reported: I heard the Messenger of Allah (ﷺ) saying, \"Allah does not listen so attentively to anything as He listens to the recitation of the Qur'an by a Prophet who recites well with a melodious and audible voice.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "71",
-      "chapterTitle": "- باب التواضع وخفض الجناح للمؤمنين",
-      "urn": 1705990,
-      "body": "<p>- وعن أنس رضي الله عنه أنه مر على صبيان فسلم عليهم وقال‏:‏ كان النبي صلى الله عليه وسلم يفعله‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
+      "chapterNumber": "182",
+      "chapterTitle": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:",
+      "urn": 1709950,
+      "body": "<p>- وعن أبي هريرة رضي الله عنه قال ‏:‏سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏ما أذن الله لشيء ما أذن لنبي حسن الصوت يتغنى بالقرآن يجهر به ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
       "grades": []
     }
   ]
