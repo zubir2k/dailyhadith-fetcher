@@ -1,24 +1,34 @@
 {
-  "collection": "riyadussalihin",
+  "collection": "adab",
   "bookNumber": "15",
-  "chapterId": "244.00",
-  "hadithNumber": "1415",
+  "chapterId": "152.00",
+  "hadithNumber": "327",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "244",
-      "chapterTitle": "The Excellence of the Remembrance of Allah",
-      "urn": 1612820,
-      "body": "<p>Thauban (May Allah be pleased with him) reported: Whenever the Messenger of Allah (ﷺ) concluded his prayer, he would beg forgiveness from Allah thrice and then would recite: \"Allahumma Antas- Salamu, wa minkas-salamu, tabarakta ya Dhal-Jalali wal-Ikram (O Allah, You are the Grantor of security, and security comes from You. You are Blessing, O You Who have majesty and nobility)!\" (Imam) Al-Awza'i, one of the narrators of this Hadith, was asked: \"How forgiveness is to be sought?\" He answered: \"The Messenger of Allah (ﷺ) used to say: 'Astaghfirullah! Astaghfirullah! (I beseech Allah for forgiveness, I beseech Allah for forgiveness)'.\"<br/><br/><b>[Muslim]</b>.</p>",
-      "grades": []
+      "chapterNumber": "152",
+      "chapterTitle": "The fault-finder",
+      "urn": 2203270,
+      "body": "<p>Hukaym ibn Sa'd heard 'Ali say, \"Do not be hasty, spreading and\ndivulging secrets. Ahead of you lies a severe, distressing affliction and\nevents which would take a long time explain - namely oppressive conflicts.\"</p>",
+      "grades": [
+        {
+          "graded_by": "Al-Albani",
+          "grade": "Sahih"
+        }
+      ]
     },
     {
       "lang": "ar",
-      "chapterNumber": "244",
-      "chapterTitle": "- باب فضل الذكر والحث عليه",
-      "urn": 1714050,
-      "body": "<p>- وعن ثوبان رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم‏:‏ إذا انصرف من صلاته استغفر ثلاثا ، وقال ‏:‏ ‏\"‏ اللهم أنت السلام ومنك السلام تباركت يا ذا الجلال والإكرام “ قيل للأوزاعي ، وهو أحد رواة الحديث ‏:‏ كيف الاستغفار ‏؟‏ قال ‏:‏ يقول ‏:‏ أستغفر الله أستغفر الله ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏</p>",
-      "grades": []
+      "chapterNumber": "152",
+      "chapterTitle": "بَابُ الْعَيَّابِ",
+      "urn": 2303250,
+      "body": "<p>حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عِمْرَانَ بْنِ ظَبْيَانَ، عَنْ أَبِي يَحْيَى حَكِيمِ بْنِ سَعْدٍ قَالَ‏:‏ سَمِعْتُ عَلِيًّا يَقُولُ‏:‏ لاَ تَكُونُوا عُجُلاً مَذَايِيعَ بُذُرًا، فَإِنْ مِنْ وَرَائِكُمْ بَلاَءً مُبَرِّحًا مُمْلِحًا، وَأُمُورًا مُتَمَاحِلَةً رُدُحًا‏.‏</p>",
+      "grades": [
+        {
+          "graded_by": "الألباني",
+          "grade": "صـحـيـح"
+        }
+      ]
     }
   ]
 }
