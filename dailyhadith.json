@@ -1,23 +1,23 @@
 {
   "collection": "riyadussalihin",
-  "bookNumber": "8",
-  "chapterId": "182.00",
-  "hadithNumber": "1004",
+  "bookNumber": "17",
+  "chapterId": "305.00",
+  "hadithNumber": "1685",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "182",
-      "chapterTitle": "The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
-      "urn": 1620470,
-      "body": "<p>Abu Hurairah (may Allah be pleased with him) reported: I heard the Messenger of Allah (ﷺ) saying, \"Allah does not listen so attentively to anything as He listens to the recitation of the Qur'an by a Prophet who recites well with a melodious and audible voice.\"<br/><br/><b>[Al-Bukhari and Muslim]</b>.<br/><br/></p>",
+      "chapterNumber": "305",
+      "chapterTitle": "Prohibition of Drawing Portraits",
+      "urn": 1624860,
+      "body": "<p>Ibn 'Umar (May Allah be pleased with them) said: Jibril (Gabriel) promised to visit the Messenger of Allah (ﷺ) but delayed and this grieved him very much. When he came out of his house, Jibril met him. The Messenger of Allah (ﷺ) asked him about the reason of delay, and he replied: \"We do not enter a house in which there is a dog or a portrait.\"<br/><br/><b>[Al-Bukhari]</b>.</p>",
       "grades": []
     },
     {
       "lang": "ar",
-      "chapterNumber": "182",
-      "chapterTitle": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:",
-      "urn": 1709950,
-      "body": "<p>- وعن أبي هريرة رضي الله عنه قال ‏:‏سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏ما أذن الله لشيء ما أذن لنبي حسن الصوت يتغنى بالقرآن يجهر به ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏</p>",
+      "chapterNumber": "305",
+      "chapterTitle": "- باب تحريم تصوير الحيوان في بساط أو حجر أو ثوب أو درهم أو مخدة أو دينار أو وسادة وغير ذلك وتحريم اتخاذ الصور في حائط وسقف وستر وعمامة وثوب ونحوها والأمر بإتلاف الصورة",
+      "urn": 1716750,
+      "body": "<p>- وعن ابن عمر رضي الله عنهما قال‏:‏ وعد رسول الله صلى الله عليه وسلم جبريل أن يأتيه فراث عليه حتى اشتد على رسول الله صلى الله عليه وسلم، فخرج فلقيه جبريل فشكا إليه، فقال‏:‏ إنا لا ندخل بيتًا فيه كلب ولا صورة‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏ ‏(‏‏(‏‏\"‏راث‏\"‏‏:‏ أبطأ، وهو بالثاء المثلثة‏)‏‏)‏‏.‏</p>",
       "grades": []
     }
   ]
