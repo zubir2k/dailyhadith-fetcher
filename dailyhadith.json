@@ -1,15 +1,15 @@
 {
   "collection": "adab",
-  "bookNumber": "24",
-  "chapterId": "201.00",
-  "hadithNumber": "427",
+  "bookNumber": "17",
+  "chapterId": "161.00",
+  "hadithNumber": "350",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "201",
-      "chapterTitle": "Those who revile one another are two shaytans",
-      "urn": 2204270,
-      "body": "<p>'Iyad ibn Himar said, \"I said, 'Messenger of Allah, there is someone\nwho reviles me.' The Prophet, may Allah bless him and grant him peace,\nsaid, 'Those who revile one another are two shaytans who accuse one another\nand deny one another.'\"</p>",
+      "chapterNumber": "161",
+      "chapterTitle": "The Excellence of Visiting",
+      "urn": 2203500,
+      "body": "<p>Abu Hurayra reported that the Prophet, may Allah bless him and\ngrant him peace, said, \"A man visited a brother of his in a village, so\nAllah put an angel in wait for him on the road. He asked, 'Where are you\ngoing?' He replied, 'To a brother of mine in this village.' He said, 'Is\nhe responsible for some blessing you have?' He said, 'No, I love him for\nAllah.' He said, 'I am a messenger of Allah to you. Allah loves you as\nyou love him.'\"</p>",
       "grades": [
         {
           "graded_by": "Al-Albani",
@@ -19,10 +19,10 @@
     },
     {
       "lang": "ar",
-      "chapterNumber": "201",
-      "chapterTitle": "بَابُ الْمُسْتَبَّانِ شَيْطَانَانِ يَتَهَاتَرَانِ وَيَتَكَاذَبَانِ",
-      "urn": 2304250,
-      "body": "<p>حَدَّثَنَا عَمْرُو بْنُ مَرْزُوقٍ، قَالَ‏:‏ أَخْبَرَنَا عِمْرَانُ، عَنْ قَتَادَةَ، عَنْ يَزِيدَ بْنِ عَبْدِ اللهِ بْنِ الشِّخِّيرِ، عَنْ عِيَاضِ بْنِ حِمَارٍ قَالَ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، الرَّجُلُ يَسُبُّنِي‏؟‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ الْمُسْتَبَّانِ شَيْطَانَانِ يَتَهَاتَرَانِ وَيَتَكَاذَبَانِ‏.‏</p>",
+      "chapterNumber": "161",
+      "chapterTitle": "بَابُ فَضْلِ الزِّيَارَةِ",
+      "urn": 2303480,
+      "body": "<p>حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، وَمُوسَى بْنُ إِسْمَاعِيلَ، قَالاَ‏:‏ حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَبِي رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ زَارَ رَجُلٌ أَخًا لَهُ فِي قَرْيَةٍ، فَأَرْصَدَ اللَّهُ لَهُ مَلَكًا عَلَى مَدْرَجَتِهِ، فَقَالَ‏:‏ أَيْنَ تُرِيدُ‏؟‏ قَالَ‏:‏ أَخًا لِي فِي هَذِهِ الْقَرْيَةِ، فَقَالَ‏:‏ هَلْ لَهُ عَلَيْكَ مِنْ نِعْمَةٍ تَرُبُّهَا‏؟‏ قَالَ‏:‏ لاَ، إِنِّي أُحِبُّهُ فِي اللهِ، قَالَ‏:‏ فَإِنِّي رَسُولُ اللهِ إِلَيْكَ، أَنَّ اللَّهَ أَحَبَّكَ كَمَا أَحْبَبْتَهُ‏.‏</p>",
       "grades": [
         {
           "graded_by": "الألباني",
