@@ -1,24 +1,34 @@
 {
-  "collection": "riyadussalihin",
-  "bookNumber": "17",
-  "chapterId": "305.00",
-  "hadithNumber": "1685",
+  "collection": "adab",
+  "bookNumber": "24",
+  "chapterId": "201.00",
+  "hadithNumber": "427",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": "305",
-      "chapterTitle": "Prohibition of Drawing Portraits",
-      "urn": 1624860,
-      "body": "<p>Ibn 'Umar (May Allah be pleased with them) said: Jibril (Gabriel) promised to visit the Messenger of Allah (ﷺ) but delayed and this grieved him very much. When he came out of his house, Jibril met him. The Messenger of Allah (ﷺ) asked him about the reason of delay, and he replied: \"We do not enter a house in which there is a dog or a portrait.\"<br/><br/><b>[Al-Bukhari]</b>.</p>",
-      "grades": []
+      "chapterNumber": "201",
+      "chapterTitle": "Those who revile one another are two shaytans",
+      "urn": 2204270,
+      "body": "<p>'Iyad ibn Himar said, \"I said, 'Messenger of Allah, there is someone\nwho reviles me.' The Prophet, may Allah bless him and grant him peace,\nsaid, 'Those who revile one another are two shaytans who accuse one another\nand deny one another.'\"</p>",
+      "grades": [
+        {
+          "graded_by": "Al-Albani",
+          "grade": "Sahih"
+        }
+      ]
     },
     {
       "lang": "ar",
-      "chapterNumber": "305",
-      "chapterTitle": "- باب تحريم تصوير الحيوان في بساط أو حجر أو ثوب أو درهم أو مخدة أو دينار أو وسادة وغير ذلك وتحريم اتخاذ الصور في حائط وسقف وستر وعمامة وثوب ونحوها والأمر بإتلاف الصورة",
-      "urn": 1716750,
-      "body": "<p>- وعن ابن عمر رضي الله عنهما قال‏:‏ وعد رسول الله صلى الله عليه وسلم جبريل أن يأتيه فراث عليه حتى اشتد على رسول الله صلى الله عليه وسلم، فخرج فلقيه جبريل فشكا إليه، فقال‏:‏ إنا لا ندخل بيتًا فيه كلب ولا صورة‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏ ‏(‏‏(‏‏\"‏راث‏\"‏‏:‏ أبطأ، وهو بالثاء المثلثة‏)‏‏)‏‏.‏</p>",
-      "grades": []
+      "chapterNumber": "201",
+      "chapterTitle": "بَابُ الْمُسْتَبَّانِ شَيْطَانَانِ يَتَهَاتَرَانِ وَيَتَكَاذَبَانِ",
+      "urn": 2304250,
+      "body": "<p>حَدَّثَنَا عَمْرُو بْنُ مَرْزُوقٍ، قَالَ‏:‏ أَخْبَرَنَا عِمْرَانُ، عَنْ قَتَادَةَ، عَنْ يَزِيدَ بْنِ عَبْدِ اللهِ بْنِ الشِّخِّيرِ، عَنْ عِيَاضِ بْنِ حِمَارٍ قَالَ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، الرَّجُلُ يَسُبُّنِي‏؟‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ الْمُسْتَبَّانِ شَيْطَانَانِ يَتَهَاتَرَانِ وَيَتَكَاذَبَانِ‏.‏</p>",
+      "grades": [
+        {
+          "graded_by": "الألباني",
+          "grade": "صـحـيـح"
+        }
+      ]
     }
   ]
 }
