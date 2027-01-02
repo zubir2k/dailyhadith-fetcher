@@ -1,29 +1,34 @@
 {
-  "collection": "shamail",
-  "bookNumber": "40",
-  "chapterId": "40.00",
-  "hadithNumber": "269",
+  "collection": "adab",
+  "bookNumber": "15",
+  "chapterId": "152.00",
+  "hadithNumber": "327",
   "hadith": [
     {
       "lang": "en",
-      "chapterNumber": null,
-      "chapterTitle": null,
-      "urn": 1802560,
-      "body": "<p>Abu Salama ibn 'Abd ar-Rahman asked 'A’isha (may Allah the Exalted be well pleased with her): \n“How was the ritual prayer of Allah’s Messenger (Allah bless him and give him peace) during Ramadan?” so she said: “Neither in Ramadan nor in any other month would Allah’s Messenger (Allah bless him and give him peace) add to the total of eleven cycles of  ritual prayer. He would perform four — do not ask about their excellence or their length — then he would perform four — do not ask about their excellence or their length — and then he would perform three.”\n‘A'isha said (may Allah the Exalted be well pleased with her): “I said: ‘O Messenger of Allah, do you sleep before you perform the odd-numbered ritual prayer ?' He said: ‘O 'A'isha, my eyes may sleep, but my heart does not sleep!’”</p>",
+      "chapterNumber": "152",
+      "chapterTitle": "The fault-finder",
+      "urn": 2203270,
+      "body": "<p>Hukaym ibn Sa'd heard 'Ali say, \"Do not be hasty, spreading and\ndivulging secrets. Ahead of you lies a severe, distressing affliction and\nevents which would take a long time explain - namely oppressive conflicts.\"</p>",
       "grades": [
         {
-          "graded_by": "Zubair `Aliza'i",
-          "grade": "Sahih Isnād"
+          "graded_by": "Al-Albani",
+          "grade": "Sahih"
         }
       ]
     },
     {
       "lang": "ar",
-      "chapterNumber": null,
-      "chapterTitle": null,
-      "urn": 1902700,
-      "body": "<p>حَدَّثَنَا إِسْحَاقُ بْنُ مُوسَى، قَالَ‏:‏ حَدَّثَنَا مَعْنٌ، قَالَ‏:‏ حَدَّثَنَا مَالِكٌ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّهُ أَخْبَرَهُ أَنَّهُ سَأَلَ عَائِشَةَ، كَيْفَ كَانَتْ صَلاةُ رَسُولِ اللهِ صلى الله عليه وسلم فِي رَمَضَانَ‏؟‏ فَقَالَتْ‏:‏ مَا كَانَ رَسُولُ اللهِ صلى الله عليه وسلم لِيَزِيدَ فِي رَمَضَانَ وَلا فِي غَيْرِهِ عَلَى إِحْدَى عَشْرَةَ رَكْعَةً، يُصَلِّي أَرْبَعًا، لا تَسْأَلْ عَنْ حُسْنِهِنَّ، وَطُولِهِنَّ، ثُمَّ يُصَلِّي أَرْبَعًا لا تَسْأَلْ عَنْ حُسْنِهِنَّ وَطُولِهِنَّ، ثُمَّ يُصَلِّي ثَلاثًا، قَالَتْ عَائِشَةُ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، أَتَنَامُ قَبْلَ أَنْ تُوتِرَ‏؟‏ فَقَالَ‏:‏ يَا عَائِشَةُ، إِنَّ عَيْنَيَّ تَنَامَانِ، وَلا يَنَامُ قَلْبِي‏.‏</p>",
-      "grades": []
+      "chapterNumber": "152",
+      "chapterTitle": "بَابُ الْعَيَّابِ",
+      "urn": 2303250,
+      "body": "<p>حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عِمْرَانَ بْنِ ظَبْيَانَ، عَنْ أَبِي يَحْيَى حَكِيمِ بْنِ سَعْدٍ قَالَ‏:‏ سَمِعْتُ عَلِيًّا يَقُولُ‏:‏ لاَ تَكُونُوا عُجُلاً مَذَايِيعَ بُذُرًا، فَإِنْ مِنْ وَرَائِكُمْ بَلاَءً مُبَرِّحًا مُمْلِحًا، وَأُمُورًا مُتَمَاحِلَةً رُدُحًا‏.‏</p>",
+      "grades": [
+        {
+          "graded_by": "الألباني",
+          "grade": "صـحـيـح"
+        }
+      ]
     }
   ]
 }
